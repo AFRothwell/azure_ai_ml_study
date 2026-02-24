@@ -1,0 +1,9 @@
+primary_subsection_ref,subsection_titles,count
+4.1.1,Select and deploy a language model from the model catalog,8
+4.1.1,Select and deploy a language model from the model catalog | Define and track prompt variants,1
+4.1.2,Compare language models using benchmarks,7
+4.2.2,Define and track prompt variants | Use tracing to evaluate your flow,9
+4.2.5,Use tracing to evaluate your flow,2
+4.3.1,"Prepare data for RAG, including cleaning, chunking, and embedding",10
+4.3.3,Configure an Azure AI Search-based index store,10
+4.4.3,Run a fine-tuning job,6

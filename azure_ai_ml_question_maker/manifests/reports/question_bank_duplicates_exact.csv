@@ -1,0 +1,9 @@
+dup_group_id,bank_question_id,batch_id,question_id,question_type,subsection_refs,stem_normalized
+EXACT-001,batch_20260222_03::Q9,batch_20260222_03,Q9,DragDropMatching,2.2.4,match each feature store concept with its description
+EXACT-001,batch_20260223_01::Q9,batch_20260223_01,Q9,DragDropMatching,2.2.4,match each feature store concept with its description
+EXACT-002,batch_20260223_02::Q12,batch_20260223_02,Q12,MultiSelect,3.1.3|3.1.6,which practices improve reproducibility for scheduled training jobs
+EXACT-002,batch_20260223_04::Q1,batch_20260223_04,Q1,MultiSelect,3.1.3|3.1.6,which practices improve reproducibility for scheduled training jobs
+EXACT-003,batch_20260223_04::Q11,batch_20260223_04,Q11,MultiSelect,4.3.1,which steps are required before retrieval quality evaluation
+EXACT-003,batch_20260223_05::Q17,batch_20260223_05,Q17,MultiSelect,4.3.1,which steps are required before retrieval quality evaluation
+EXACT-004,batch_20260223_06::Q10,batch_20260223_06,Q10,DragDropMatching,2.2.4,match each feature store concept with its purpose
+EXACT-004,batch_20260223_s2_01::Q9,batch_20260223_s2_01,Q9,DragDropMatching,2.2.4,match each feature store concept with its purpose

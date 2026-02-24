@@ -1,0 +1,2 @@
+   cd mslearn-ai-foundry/labfiles/chat-app/python
+   ls -a -l

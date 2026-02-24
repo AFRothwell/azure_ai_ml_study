@@ -1,0 +1,10 @@
+[42068:40368:0118/124232.521:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:206] No machine level policy manager exists.
+[1344:33284:0118/124232.626:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 20
+[42220:43960:0118/124232.626:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 20
+[41020:27716:0118/124232.725:VERBOSE1:components\viz\service\main\viz_main_impl.cc:86] VizNullHypothesis is disabled (not a warning)
+[39620:38224:0118/124232.825:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 20
+[33752:42900:0118/124232.934:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 20
+[42924:38328:0118/124232.959:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 20
+[42068:41316:0118/124235.037:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[42068:41316:0118/124256.127:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[42068:41316:0118/124340.066:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT

@@ -1,0 +1,21 @@
+question_id,question_type,selection_instruction,correct_answers,correct_count,subsection_refs
+Q1,SingleSelect,Select one answer.,A,1,1.1.1
+Q2,SingleSelect,Select one answer.,B,1,1.1.1
+Q3,SingleSelect,Select one answer.,C,1,1.1.1
+Q4,SingleSelect,Select one answer.,D,1,1.1.1
+Q5,SingleSelect,Select one answer.,A,1,1.1.1
+Q6,SingleSelect,Select one answer.,B,1,1.1.2
+Q7,SingleSelect,Select one answer.,C,1,1.1.2
+Q8,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,1.1.2
+Q9,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,1.1.2
+Q10,SingleSelect,Select one answer.,D,1,1.1.2
+Q11,SingleSelect,Select one answer.,A,1,1.2.2
+Q12,SingleSelect,Select one answer.,B,1,1.2.2
+Q13,SingleSelect,Select one answer.,C,1,1.2.2
+Q14,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A,1,1.2.2
+Q15,SingleSelect,Select one answer.,D,1,1.2.2
+Q16,YesNo,Select one answer.,Yes,1,1.2.4
+Q17,SingleSelect,Select one answer.,A,1,1.2.4
+Q18,MultiSelect,Select all that apply.,A;B;C,3,1.2.4
+Q19,SingleSelect,Select one answer.,B,1,1.2.4
+Q20,HotspotCodeCompletion,Select the correct option for the placeholder.,___1___=B,1,1.2.4

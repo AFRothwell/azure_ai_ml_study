@@ -1,0 +1,124 @@
+{
+  "bookmarks_total": 23,
+  "fetch_results": {
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/02-Explore-Azure-Machine-Learning.html": {
+      "status": "ok",
+      "title": "Explore the Azure Machine Learning workspace | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/02-Explore-developer-tools.html": {
+      "status": "ok",
+      "title": "Explore developer tools for workspace interaction | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/03-Make-data-available.html": {
+      "status": "ok",
+      "title": "Make data available in Azure Machine Learning | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/04-Work-with-compute.html": {
+      "status": "ok",
+      "title": "Work with compute resources in Azure Machine Learning | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/04-Work-with-environments.html": {
+      "status": "ok",
+      "title": "Work with environments in Azure Machine Learning | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/06-AutoML-classification-model.html": {
+      "status": "ok",
+      "title": "Find the best classification model with Automated Machine Learning | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/07-Notebooks-mlflow-tracking.html": {
+      "status": "ok",
+      "title": "Track model training in notebooks with MLflow | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/08-Script-command-job.html": {
+      "status": "ok",
+      "title": "Run a training script as a command job in Azure Machine Learning | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/08-Script-mlflow-tracking.html": {
+      "status": "ok",
+      "title": "Use MLflow to track training jobs | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/09-Hyperparameter-tuning.html": {
+      "status": "ok",
+      "title": "Perform hyperparameter tuning with a sweep job | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/09-Run-pipelines.html": {
+      "status": "ok",
+      "title": "Run pipelines in Azure Machine Learning | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/10-Log-mlflow-models.html": {
+      "status": "ok",
+      "title": "Log and register models with MLflow | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/10-Compare-models.html": {
+      "status": "error",
+      "title": "",
+      "error": "HTTP 404"
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/11-Deploy-online-endpoint.html": {
+      "status": "ok",
+      "title": "Deploy a model to a managed online endpoint | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/11-Deploy-batch-endpoint.html": {
+      "status": "ok",
+      "title": "Deploy a model to a batch endpoint | mslearn-azure-ml",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/01-Explore-ai-studio.html": {
+      "status": "ok",
+      "title": "Prepare for an AI development project | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/02-Explore-model-catalog.html": {
+      "status": "ok",
+      "title": "Choose and deploy a language model | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/02a-AI-foundry-sdk.html": {
+      "status": "ok",
+      "title": "Create a generative AI chat app | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/03-Use-prompt-flow-chat.html": {
+      "status": "ok",
+      "title": "Use a prompt flow to manage conversation in a chat app | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/04-Use-own-data.html": {
+      "status": "ok",
+      "title": "Create a generative AI app that uses your own data | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/05-Finetune-model.html": {
+      "status": "ok",
+      "title": "Fine-tune a language model | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/06-Explore-content-filters.html": {
+      "status": "ok",
+      "title": "Apply content filters to prevent the output of harmful content | Develop generative AI solutions in Azure",
+      "error": ""
+    },
+    "https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/07-Evaluate-prompt-flow.html": {
+      "status": "ok",
+      "title": "Evaluate generative AI model performance | Develop generative AI solutions in Azure",
+      "error": ""
+    }
+  },
+  "repo_totals": {
+    "mslearn-azure-ml": 16,
+    "mslearn-ai-studio": 10
+  }
+}

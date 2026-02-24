@@ -1,0 +1,2 @@
+    cd azure-ml-labs/Labs/08/src/
+    python train-model-parameters.py --training_data diabetes.csv

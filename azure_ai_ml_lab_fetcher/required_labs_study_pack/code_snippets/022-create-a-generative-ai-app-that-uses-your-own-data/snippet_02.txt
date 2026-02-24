@@ -1,0 +1,1 @@
+   cd mslearn-ai-foundry/labfiles/rag-app/python

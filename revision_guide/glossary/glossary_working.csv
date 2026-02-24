@@ -1,0 +1,40 @@
+candidate_term,section_refs,type,decision,canonical_term,plain_english_definition,why_it_matters,where_it_appears,merge_target,exclude_reason,notes
+F1 score,"2.1.3|2.3.3",term,include,F1 score,"Harmonic mean of precision and recall.","Useful when class imbalance makes accuracy misleading.","2.1.3, 2.3.3",,,confirmed added
+Precision,"2.2.6|2.3.3",term,include,Precision,"Of predicted positives, how many are truly positive.","Important when false positives are costly.","2.2.6, 2.3.3",,,confirmed added
+Recall,"2.2.6|2.3.3",term,include,Recall,"Of true positives, how many the model catches.","Important when false negatives are costly.","2.2.6, 2.3.3",,,confirmed added
+AUC,"2.3.3",term,include,AUC (ROC-AUC),"How well a classifier ranks positives above negatives.","Strong comparison metric in many binary classification setups.","2.3.3",,,confirmed added
+RMSE,"2.1.1|2.3.3",term,include,RMSE,"Square root of mean squared error in target units.","Easy to interpret regression error magnitude.","2.1.1, 2.3.3",,,confirmed added
+Metric alignment,"2.3.3",term,include,Metric alignment,"Matching optimized metric to actual business objective.","Prevents choosing the wrong model for real goals.","2.3.3",,,pass2 added
+Goal direction,"2.3.3",term,include,Goal direction,"Whether a metric should be maximized or minimized.","Wrong direction can invert sweep decisions.","2.3.3",,,pass2 added
+Train/validation split,"4.4.1|4.4.3",term,include,Train/validation split,"Division of data for fitting versus configuration selection.","Needed to detect overfitting before final test.","4.4.1, 4.4.3",,,pass2 added
+Data leakage,"2.2.4|4.4.1",term,include,Data leakage,"Using future/unavailable information during training.","Creates misleadingly high metrics and poor real-world performance.","2.2.4, 4.4.1",,,pass2 added
+Run,"3.1.4|3.2.5",term,include,Run,"Single recorded execution with logs and outputs.","Core unit for troubleshooting and lineage.","3.1.4, 3.2.5",,,pass2 added
+Input binding,"3.1.1|3.1.5",term,include,Input binding,"Mapping job inputs into script parameters.","Avoids path/parameter mismatches at runtime.","3.1.1, 3.1.5",,,pass2 added
+Job lifecycle,"3.1.6|3.1.7",term,include,Job lifecycle,"State progression from queued to completed/failed.","Helps pinpoint failure stage quickly.","3.1.6, 3.1.7",,,pass2 added
+Interface contract,"3.2.1",term,include,Interface contract,"Declared inputs/outputs and behavior for a component.","Prevents broken pipeline step handoffs.","3.2.1",,,pass2 added
+Pipeline parameter,"3.2.2",term,include,Pipeline parameter,"Config value passed across pipeline steps.","Enables one pipeline to serve multiple scenarios.","3.2.2",,,pass2 added
+Input schema,"3.3.1",term,include,Input schema,"Expected inference input fields and types.","Supports payload validation before scoring.","3.3.1",,,pass2 added
+Output schema,"3.3.1",term,include,Output schema,"Expected inference output structure and types.","Improves integration reliability downstream.","3.3.1",,,pass2 added
+Model version,"3.3.3",term,include,Model version,"Immutable revision under a model name.","Enables safe rollout and rollback.","3.3.3",,,pass2 added
+Reproducibility,"1.1.3|3.1.3",term,include,Reproducibility,"Ability to rerun and get comparable results.","Foundation for trust and debugging.","1.1.3, 3.1.3",,,pass2 added
+Groundedness,"4.3.4",term,include,Groundedness,"Degree answer claims are supported by retrieved evidence.","Primary RAG quality/safety check.","4.3.4",,,pass2 added
+Retrieval recall@k,"4.3.4",term,include,Retrieval recall@k,"Fraction of relevant chunks in top-k retrieval.","Diagnoses retriever quality directly.","4.3.4",,,pass2 added
+Similarity metric,"4.3.2",term,include,Similarity metric,"How vector closeness is measured.","Changes retrieval ranking behavior.","4.3.2",,,pass2 added
+ANN index,"4.3.2",term,include,ANN index,"Approximate nearest-neighbor index for vector lookup.","Enables fast retrieval at scale.","4.3.2",,,pass2 added
+Throughput quota,"4.1.1",term,include,Throughput quota,"Allowed request/token capacity for deployment.","Hard limit for production load planning.","4.1.1",,,pass2 added
+Deployment SKU/type,"4.1.1",term,include,Deployment SKU/type,"Selected deployment performance/cost tier.","Directly impacts latency, cost, and scaling.","4.1.1",,,pass2 added
+Identity-based auth,"1.2.2",term,include,Identity-based auth,"Access model using managed identity or Entra ID context.","Reduces secret handling risk and supports least privilege.","1.2.2",,,pass2 added
+Credential-based auth,"1.2.2",term,include,Credential-based auth,"Access model using key, SAS, or service principal secret.","Needed when identity-based auth is not feasible.","1.2.2",,,pass2 added
+Autoscale,"1.1.2|1.2.3",term,include,Autoscale,"Automatic scaling of compute resources based on demand.","Reduces idle cost and improves elasticity.","1.1.2, 1.2.3",,,pass2 added
+Instance count,"3.1.2",term,include,Instance count,"Number of nodes/instances allocated to a job.","Affects runtime, parallelism, and spend.","3.1.2",,,pass2 added
+Commit SHA,"1.2.4",term,include,Commit SHA,"Unique hash identifying exact source revision.","Core unit for run-to-code traceability.","1.2.4",,,pass2 added
+Missing-value handling,"1.1.1|2.2.2",term,include,Missing-value handling,"Explicit strategy for null/empty values.","Poor handling can distort metrics and bias models.","1.1.1, 2.2.2",,,pass2 added
+Feature lineage,"3.3.2",term,include,Feature lineage,"Trace from model to feature definitions and versions.","Supports reproducibility and governance.","3.3.2",,,pass2 added
+Deployment readiness,"4.4.4",term,include,Deployment readiness,"Evidence-based go/no-go state before production.","Prevents premature release.","4.4.4",,,pass2 added
+Content filter outcomes,"4.1.3",term,include,Content filter outcomes,"Allowed/flagged/blocked safety results.","Guides prompt fixes and runtime handling.","4.1.3",,,pass2 added
+Artifact path,"3.2.3",term,include,Artifact path,"Storage location where run outputs are written.","Wrong paths break downstream handoffs.","3.2.3",,,pass2 added
+Default value,"3.1.5",term,include,Default value,"Fallback value used when input is omitted.","Prevents avoidable run failures.","3.1.5",,,pass2 added
+Evaluation interval,"2.3.4",term,include,Evaluation interval,"How often early termination checks are applied.","Too frequent checks can cut promising runs early.","2.3.4",,,pass2 added
+Cache reuse,"3.2.5",term,include,Cache reuse,"Reusing previous compatible pipeline step results.","Speeds reruns but can hide expected re-execution.","3.2.5",,,pass2 added
+Execution trace,"4.2.5",term,include,Execution trace,"Chronological flow/node execution record.","Key for debugging multi-step prompt flows.","4.2.5",,,pass2 added
+Error analysis,"2.1.5|3.3.4",term,include,Error analysis,"Investigation of where model errors cluster.","Makes model quality issues actionable.","2.1.5, 3.3.4",,,pass2 added
