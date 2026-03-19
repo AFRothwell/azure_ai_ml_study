@@ -1,0 +1,163 @@
+question_id,question_type,selection_instruction,correct_answers,correct_count,subsection_refs,rationale_text,rationale_links
+Q1,SingleSelect,Select one answer.,A,1,1.1.1,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Identify the structure and format for datasets.
+
+Why Others Are Wrong:
+- B: 'Convert every column to free text and parse later during scoring.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- C: 'Train directly from raw files and let model runtime infer missing columns.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- D: 'Exclude all rows with any optional field populated.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+
+Concept Anchor: For Identify the structure and format for datasets, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You are preparing data for supervised training, but incoming files contain mixed date formats and optional columns that vary by source. Which approach best ensures repeatable inges).",[]
+Q2,SingleSelect,Select one answer.,B,1,1.1.1,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Identify the structure and format for datasets.
+
+Why Others Are Wrong:
+- A: 'Keep all names as-is to preserve source fidelity.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- C: 'Remove target columns and train unsupervised models.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- D: 'Add a model feature that indicates which column held the label.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+
+Concept Anchor: For Identify the structure and format for datasets, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A team stores target labels in different column names (`y`, `label`, `target`) across monthly files. What is the best data preparation decision before training?).",[]
+Q3,SingleSelect,Select one answer.,C,1,1.1.1,"Correct Answer: C
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Identify the structure and format for datasets.
+
+Why Others Are Wrong:
+- A: 'Replace nested fields with random hashes.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- B: 'Keep JSON raw and run endpoint-time extraction only.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- D: 'Store nested fields in image format for faster parsing.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+
+Concept Anchor: For Identify the structure and format for datasets, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You need to join transaction data and customer features where one table has nested JSON attributes. Which step is most appropriate before model training?).",[]
+Q4,SingleSelect,Select one answer.,D,1,1.1.1,"Correct Answer: D
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Identify the structure and format for datasets.
+
+Why Others Are Wrong:
+- A: 'Use ad hoc notebook cells with manual path edits for each run.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- B: 'Depend on endpoint payload schema to standardize training data.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- C: 'Copy data into local folders and train from local paths only.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+
+Concept Anchor: For Identify the structure and format for datasets, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You have a reproducibility requirement: the same training query should yield the same logical dataset definition over time. Which approach best supports this?).",[]
+Q5,SingleSelect,Select one answer.,A,1,1.1.1,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Identify the structure and format for datasets.
+
+Why Others Are Wrong:
+- B: 'Leave schema untyped and cast at model deployment.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- C: 'Remove all numeric features from training.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- D: 'Combine all fields into one text blob.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+
+Concept Anchor: For Identify the structure and format for datasets, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Which dataset-design choice most directly reduces training failures caused by unexpected type drift?).",[]
+Q6,SingleSelect,Select one answer.,B,1,1.1.2,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Determine the compute specifications for machine learning workloads.
+
+Why Others Are Wrong:
+- A: 'One always-on GPU compute instance for both notebooks and jobs.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- C: 'Managed online endpoint for training and exploration.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- D: 'Attached AKS cluster for ad hoc notebook work.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+
+Concept Anchor: For Determine the compute specifications for machine learning workloads, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Your jobs run once per night, require GPU acceleration, and should minimize idle cost. Analysts also need daytime notebook sessions. Which setup is best?). Governance note: selected approach supports reproducibility and reviewable change control.",[]
+Q7,SingleSelect,Select one answer.,C,1,1.1.2,"Correct Answer: C
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Determine the compute specifications for machine learning workloads.
+
+Why Others Are Wrong:
+- A: 'Use one shared compute instance to simplify access control.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- B: 'Use batch endpoint as development machine.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- D: 'Use serverless language endpoint for tabular model training.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+
+Concept Anchor: For Determine the compute specifications for machine learning workloads, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A model team needs isolated environments for interactive debugging and production training execution. Which design aligns best?).",[]
+Q8,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,1.1.2,"Correct Answer: A>B>C>D>E
+
+Why Correct: This answer is consistent with DragDropReorder requirements ('Drag and drop all options into the correct order.') and aligns with the Azure AI/ML concept in Determine the compute specifications for machine learning workloads.
+
+Why Others Are Wrong: Alternative mappings/orders/placeholders conflict with the keyed structure for this dragdropreorder item.
+
+Concept Anchor: For Determine the compute specifications for machine learning workloads, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Arrange the compute planning steps for a new workload in a practical sequence.).",[]
+Q9,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3;D-4;E-5,5,1.1.2,"Correct Answer: A-1;B-2;C-3;D-4;E-5 | Why Correct: Each compute concept maps to a distinct operational role spanning interactive work, elastic training, scaling policy, GPU acceleration, and baseline capacity control. | Why Others Are Wrong: Alternative mappings blur workload boundaries and weaken governance of cost/performance trade-offs. | Concept Anchor: Compute architecture decisions for Azure ML workloads.",[]
+Q10,SingleSelect,Select one answer.,D,1,1.1.2,"Correct Answer: D
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Determine the compute specifications for machine learning workloads.
+
+Why Others Are Wrong:
+- A: 'Increase retry count and keep the same SKU.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- B: 'Disable metrics collection.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- C: 'Move all features to string type.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+
+Concept Anchor: For Determine the compute specifications for machine learning workloads, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A team picks an undersized VM SKU and jobs keep failing due to out-of-memory errors. What is the best correction?).",[]
+Q11,SingleSelect,Select one answer.,A,1,1.2.2,Correct Answer: A | Why Correct: Identity-based access with RBAC avoids embedded secrets and supports secure scheduled operations. | Why Others Are Wrong: Keys/SAS/anonymous access increase exposure and governance risk. | Concept Anchor: Secretless datastore authentication.,[]
+Q12,SingleSelect,Select one answer.,B,1,1.2.2,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Create and manage datastores.
+
+Why Others Are Wrong:
+- A: 'Rotate keys in every script and commit updates weekly.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- C: 'Store credentials in command-line arguments.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- D: 'Move data into endpoint request payloads.' does not best satisfy the constraints in the stem for Create and manage datastores.
+
+Concept Anchor: For Create and manage datastores, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A security review mandates centralized key rotation with minimal pipeline changes. Which approach best satisfies this requirement?).",[]
+Q13,SingleSelect,Select one answer.,C,1,1.2.2,"Correct Answer: C
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Create and manage datastores.
+
+Why Others Are Wrong:
+- A: 'Grant Storage Blob Data Owner to all contributors.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- B: 'Share one workspace-wide admin key with all teams.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- D: 'Disable audit logging to reduce overhead.' does not best satisfy the constraints in the stem for Create and manage datastores.
+
+Concept Anchor: For Create and manage datastores, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Which action most directly improves least-privilege access for training jobs reading data?).",[]
+Q14,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A,1,1.2.2,"Correct Answer: ___1___=A
+
+Why Correct: This answer is consistent with HotspotCodeCompletion requirements ('Select the correct option for each placeholder.') and aligns with the Azure AI/ML concept in Create and manage datastores.
+
+Why Others Are Wrong: Alternative mappings/orders/placeholders conflict with the keyed structure for this hotspotcodecompletion item.
+
+Concept Anchor: For Create and manage datastores, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: ```yaml inputs: raw_data: type: uri_folder path: azureml://datastores/workspaceblobstore/paths/churn/ command: >- python prep.py --input_path ___1___ ```).",[]
+Q15,SingleSelect,Select one answer.,D,1,1.2.2,"Correct Answer: D
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Create and manage datastores.
+
+Why Others Are Wrong:
+- A: 'Endpoint traffic split.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- B: 'Model benchmark score.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- C: 'Prompt flow trace IDs.' does not best satisfy the constraints in the stem for Create and manage datastores.
+
+Concept Anchor: For Create and manage datastores, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A dataset path changed and jobs now fail with ""path not found"" errors. What should you verify first?).",[]
+Q16,YesNo,Select one answer.,Yes,1,1.2.4,Correct Answer: Yes | Why Correct: Training from committed branches with stored commit SHA and linked registration metadata enables artifact-level reproducibility and controlled release lineage. | Why Others Are Wrong: A No response overlooks that both reproducibility and governance criteria are explicitly met. | Concept Anchor: Git lineage in model lifecycle control.,[]
+Q17,SingleSelect,Select one answer.,A,1,1.2.4,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Set up Git integration for source control.
+
+Why Others Are Wrong:
+- B: 'Continue notebook-only edits but store screenshots.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+- C: 'Disable model registry entries.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+- D: 'Increase endpoint timeout.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+
+Concept Anchor: For Set up Git integration for source control, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A team edits notebooks directly on shared compute without commits, then cannot explain model drift. Which policy best fixes this?).",[]
+Q18,MultiSelect,Select all that apply.,A;C;D,3,1.2.4,"Correct Answer: A;C;D
+
+Why Correct: This answer is consistent with MultiSelect requirements ('Select all that apply.') and aligns with the Azure AI/ML concept in Set up Git integration for source control.
+
+Why Others Are Wrong:
+- B: 'Keep local untracked edits for faster experimentation in production runs.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+
+Concept Anchor: For Set up Git integration for source control, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Which actions improve source-control traceability for ML jobs?).",[]
+Q19,SingleSelect,Select one answer.,B,1,1.2.4,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Set up Git integration for source control.
+
+Why Others Are Wrong:
+- A: 'Endpoint authentication mode.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+- C: 'Compute cluster idle timeout.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+- D: 'VM OS patch level.' does not best satisfy the constraints in the stem for Set up Git integration for source control.
+
+Concept Anchor: For Set up Git integration for source control, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A release manager wants to identify exactly which code version produced a registered model. Which metadata field is most useful?).",[]
+Q20,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=B,1,1.2.4,"Correct Answer: ___1___=B
+
+Why Correct: This answer is consistent with HotspotCodeCompletion requirements ('Select the correct option for the placeholder.') and aligns with the Azure AI/ML concept in Set up Git integration for source control.
+
+Why Others Are Wrong: Alternative mappings/orders/placeholders conflict with the keyed structure for this hotspotcodecompletion item.
+
+Concept Anchor: For Set up Git integration for source control, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: ```text Release checklist ```).",[]

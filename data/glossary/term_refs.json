@@ -1,0 +1,591 @@
+{
+  "Structured data": [
+    "1.1.1"
+  ],
+  "Semi-structured data": [
+    "1.1.1"
+  ],
+  "Unstructured data": [
+    "1.1.1",
+    "2.1.2",
+    "2.1.3"
+  ],
+  "Dataset split": [
+    "1.1.1",
+    "2.1.5",
+    "2.2.6"
+  ],
+  "Data preprocessing": [
+    "1.1.1",
+    "2.1.4",
+    "2.2.2"
+  ],
+  "Feature engineering": [
+    "1.1.1",
+    "2.2.2",
+    "2.2.4"
+  ],
+  "Compute specification": [
+    "1.1.2",
+    "3.1.2"
+  ],
+  "VM SKU": [
+    "1.1.2",
+    "1.2.3"
+  ],
+  "Distributed training": [
+    "1.1.2",
+    "3.1.2"
+  ],
+  "Workspace": [
+    "1.2.1"
+  ],
+  "RBAC": [
+    "1.2.1"
+  ],
+  "Datastore": [
+    "1.2.2",
+    "3.1.1"
+  ],
+  "Identity-based auth": [
+    "1.2.2"
+  ],
+  "Credential-based auth": [
+    "1.2.2"
+  ],
+  "Data asset": [
+    "1.1.1",
+    "1.2.2",
+    "3.1.1"
+  ],
+  "MLTable": [
+    "1.1.1",
+    "2.1.3",
+    "3.2.3"
+  ],
+  "Compute instance": [
+    "1.1.2",
+    "1.2.3",
+    "2.2.1"
+  ],
+  "Compute cluster (AmlCompute)": [
+    "1.1.2",
+    "1.2.3",
+    "3.1.2"
+  ],
+  "Autoscale": [
+    "1.1.2",
+    "1.2.3"
+  ],
+  "Instance count": [
+    "3.1.2"
+  ],
+  "Git traceability": [
+    "1.2.4"
+  ],
+  "Commit SHA": [
+    "1.2.4"
+  ],
+  "Automated ML (AutoML)": [
+    "1.1.3",
+    "2.1.1",
+    "2.1.5"
+  ],
+  "Featurization": [
+    "2.1.4"
+  ],
+  "Ensemble model": [
+    "2.1.1",
+    "2.1.4"
+  ],
+  "Primary metric": [
+    "2.1.1",
+    "2.3.3"
+  ],
+  "Metric alignment": [
+    "2.3.3"
+  ],
+  "Goal direction": [
+    "2.3.3"
+  ],
+  "Learning rate": [
+    "4.4.3"
+  ],
+  "Trial budget": [
+    "2.3.1"
+  ],
+  "Accuracy": [
+    "2.1.1",
+    "2.1.3",
+    "2.3.3"
+  ],
+  "Precision": [
+    "2.3.3",
+    "2.2.6"
+  ],
+  "Recall": [
+    "2.3.3",
+    "2.2.6"
+  ],
+  "F1 score": [
+    "2.1.3",
+    "2.3.3"
+  ],
+  "AUC (ROC-AUC)": [
+    "2.3.3"
+  ],
+  "MSE": [
+    "2.3.3"
+  ],
+  "RMSE": [
+    "2.1.1",
+    "2.3.3"
+  ],
+  "MAE": [
+    "2.3.3"
+  ],
+  "R\u00b2": [
+    "2.3.3"
+  ],
+  "MAPE (and sMAPE)": [
+    "2.3.3"
+  ],
+  "mAP": [
+    "2.1.2"
+  ],
+  "Validation strategy": [
+    "2.1.4",
+    "2.2.6"
+  ],
+  "Cross-validation": [
+    "2.1.4",
+    "2.2.6"
+  ],
+  "Train/validation split": [
+    "4.4.1",
+    "4.4.3"
+  ],
+  "Validation loss trend": [
+    "4.4.3"
+  ],
+  "Data leakage": [
+    "2.2.4",
+    "4.4.1"
+  ],
+  "Data profiling": [
+    "2.2.2"
+  ],
+  "Missing-value handling": [
+    "1.1.1",
+    "2.2.2"
+  ],
+  "Confusion matrix": [
+    "2.1.5",
+    "2.2.6"
+  ],
+  "Residual plot": [
+    "2.1.5",
+    "2.2.6"
+  ],
+  "Fairness": [
+    "2.1.5",
+    "2.2.6",
+    "3.3.4"
+  ],
+  "Disparity": [
+    "3.3.4"
+  ],
+  "Error analysis": [
+    "2.1.5",
+    "3.3.4"
+  ],
+  "Explainability": [
+    "2.1.5",
+    "2.2.6",
+    "3.3.4"
+  ],
+  "Feature importance": [
+    "2.1.5",
+    "3.3.4"
+  ],
+  "SHAP value": [
+    "2.1.5",
+    "3.3.4"
+  ],
+  "LIME explanation": [
+    "3.3.4"
+  ],
+  "Cohort analysis": [
+    "2.2.6",
+    "3.3.4"
+  ],
+  "MLflow run": [
+    "2.2.5",
+    "3.1.4"
+  ],
+  "Run": [
+    "3.1.4",
+    "3.2.5"
+  ],
+  "Artifact": [
+    "2.2.5",
+    "3.1.4",
+    "3.3.1"
+  ],
+  "Artifact path": [
+    "3.2.3"
+  ],
+  "Input binding": [
+    "3.1.1",
+    "3.1.5"
+  ],
+  "Job lifecycle": [
+    "3.1.6",
+    "3.1.7"
+  ],
+  "Default value": [
+    "3.1.5"
+  ],
+  "Hyperparameter tuning": [
+    "2.3.1",
+    "2.3.4"
+  ],
+  "Sampling method": [
+    "2.3.1"
+  ],
+  "Search space": [
+    "2.3.2"
+  ],
+  "Early termination policy": [
+    "2.3.4"
+  ],
+  "Evaluation interval": [
+    "2.3.4"
+  ],
+  "Bandit policy": [
+    "2.3.4"
+  ],
+  "Median stopping": [
+    "2.3.4"
+  ],
+  "Command job": [
+    "3.1.6"
+  ],
+  "Environment": [
+    "3.1.3"
+  ],
+  "Environment isolation": [
+    "2.2.1",
+    "3.1.3"
+  ],
+  "Dependency pinning": [
+    "3.1.3"
+  ],
+  "Curated environment": [
+    "3.1.3"
+  ],
+  "Job parameter": [
+    "3.1.5"
+  ],
+  "Pipeline component": [
+    "3.2.1"
+  ],
+  "Interface contract": [
+    "3.2.1"
+  ],
+  "Component versioning": [
+    "3.2.1"
+  ],
+  "Pipeline": [
+    "3.2.2"
+  ],
+  "Pipeline parameter": [
+    "3.2.2"
+  ],
+  "Pipeline caching": [
+    "3.2.2",
+    "3.2.5"
+  ],
+  "Cache reuse": [
+    "3.2.5"
+  ],
+  "MLmodel file": [
+    "3.3.1"
+  ],
+  "Model signature": [
+    "3.3.1"
+  ],
+  "Input schema": [
+    "3.3.1"
+  ],
+  "Output schema": [
+    "3.3.1"
+  ],
+  "Feature store": [
+    "2.2.4",
+    "3.3.2"
+  ],
+  "Point-in-time join": [
+    "2.2.4"
+  ],
+  "Feature retrieval spec": [
+    "3.3.2"
+  ],
+  "Feature lineage": [
+    "3.3.2"
+  ],
+  "Model registry": [
+    "2.1.5",
+    "3.3.3"
+  ],
+  "Model version": [
+    "3.3.3"
+  ],
+  "Promotion": [
+    "3.3.3"
+  ],
+  "Reproducibility": [
+    "1.1.3",
+    "3.1.3"
+  ],
+  "Traceability": [
+    "1.2.4",
+    "3.3.3"
+  ],
+  "Prompt engineering": [
+    "4.1.4",
+    "4.2.1"
+  ],
+  "Prompt variant": [
+    "4.2.2"
+  ],
+  "Prompt template": [
+    "4.2.3"
+  ],
+  "Prompt flow": [
+    "4.2.4",
+    "4.2.5"
+  ],
+  "Tracing": [
+    "4.2.5"
+  ],
+  "Execution trace": [
+    "4.2.5"
+  ],
+  "RAG (Retrieval-Augmented Generation)": [
+    "4.1.4",
+    "4.3.1",
+    "4.3.4"
+  ],
+  "Grounding": [
+    "4.1.4",
+    "4.3.4"
+  ],
+  "Groundedness": [
+    "4.3.4"
+  ],
+  "Chunking": [
+    "4.3.1"
+  ],
+  "Embedding": [
+    "4.3.1",
+    "4.3.3"
+  ],
+  "Similarity metric": [
+    "4.3.2"
+  ],
+  "ANN index": [
+    "4.3.2"
+  ],
+  "Vector search": [
+    "4.3.2",
+    "4.3.3"
+  ],
+  "Hybrid search": [
+    "4.3.3"
+  ],
+  "Retrieval recall@k": [
+    "4.3.4"
+  ],
+  "Fine-tuning": [
+    "4.1.4",
+    "4.4.1",
+    "4.4.4"
+  ],
+  "Base model": [
+    "4.4.2"
+  ],
+  "Transfer learning": [
+    "2.1.2",
+    "4.4.2"
+  ],
+  "Tokenization": [
+    "2.1.3",
+    "4.3.1"
+  ],
+  "Throughput quota": [
+    "4.1.1"
+  ],
+  "Deployment SKU/type": [
+    "4.1.1"
+  ],
+  "Deployment readiness": [
+    "4.4.4"
+  ],
+  "Overfitting": [
+    "4.4.3",
+    "4.4.4"
+  ],
+  "Content filter": [
+    "4.1.3",
+    "4.4.4"
+  ],
+  "Content filter outcomes": [
+    "4.1.3"
+  ],
+  "Adaptation cost": [
+    "4.1.4"
+  ],
+  "Algorithm constraints": [
+    "2.1.4"
+  ],
+  "Bottleneck node": [
+    "4.2.5"
+  ],
+  "Branch policy": [
+    "1.2.4"
+  ],
+  "Child job": [
+    "3.2.5"
+  ],
+  "Controlled comparison": [
+    "4.2.2"
+  ],
+  "Counterfactual insight": [
+    "2.2.6",
+    "3.3.4"
+  ],
+  "Dependency edge": [
+    "3.2.2"
+  ],
+  "Distributed config": [
+    "3.1.2"
+  ],
+  "Distribution type": [
+    "2.3.2"
+  ],
+  "Driver log": [
+    "3.1.7"
+  ],
+  "Ensembling": [
+    "2.1.4"
+  ],
+  "Environment build log": [
+    "3.1.7"
+  ],
+  "Evaluation rubric": [
+    "4.2.1"
+  ],
+  "Exploration vs exploitation": [
+    "2.3.1"
+  ],
+  "External validity": [
+    "4.1.2"
+  ],
+  "F1/accuracy": [
+    "2.3.3"
+  ],
+  "Fine-tune eligibility": [
+    "4.4.2"
+  ],
+  "Hyperparameter prior": [
+    "2.3.2"
+  ],
+  "Idle shutdown": [
+    "1.2.3"
+  ],
+  "Image build cache": [
+    "3.1.3"
+  ],
+  "Kernel selection": [
+    "2.2.1"
+  ],
+  "Lazy evaluation": [
+    "2.2.3"
+  ],
+  "mAP/accuracy": [
+    "2.1.2"
+  ],
+  "Model capacity": [
+    "4.4.2"
+  ],
+  "Nested run": [
+    "3.1.4"
+  ],
+  "Node orchestration": [
+    "4.2.4"
+  ],
+  "Output contract": [
+    "3.2.3"
+  ],
+  "Override": [
+    "3.1.5"
+  ],
+  "Parameterized rerun": [
+    "3.2.4"
+  ],
+  "Partitioning": [
+    "2.2.3"
+  ],
+  "Placeholder variable": [
+    "4.2.3"
+  ],
+  "Private endpoint/VNet": [
+    "1.2.1"
+  ],
+  "Prompt contract": [
+    "4.2.3"
+  ],
+  "Prompt intent": [
+    "4.2.1"
+  ],
+  "Recurrence trigger": [
+    "3.2.4"
+  ],
+  "Regression risk": [
+    "4.4.4"
+  ],
+  "Searchable/filterable fields": [
+    "4.3.3"
+  ],
+  "Slack factor": [
+    "2.3.4"
+  ],
+  "Source snapshot": [
+    "3.1.6"
+  ],
+  "Spot node": [
+    "1.1.2"
+  ],
+  "Step metric": [
+    "3.1.4",
+    "2.3.4"
+  ],
+  "Temperature/top_p": [
+    "4.1.3"
+  ],
+  "Tool node": [
+    "4.2.4"
+  ],
+  "Trade-off analysis": [
+    "4.1.2",
+    "4.1.4"
+  ],
+  "Train/serve consistency": [
+    "2.2.4",
+    "3.3.2"
+  ],
+  "Variant ID": [
+    "4.2.2"
+  ]
+}

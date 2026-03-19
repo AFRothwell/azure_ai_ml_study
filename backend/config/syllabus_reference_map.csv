@@ -1,0 +1,56 @@
+subsection_ref,subsection_title,section_number,content_char_count
+1.1.1,Identify the structure and format for datasets,1,2940
+1.1.2,Determine the compute specifications for machine learning workloads,1,4292
+1.1.3,Select the development approach to train a model,1,5512
+1.2.1,Create and manage a workspace,1,5334
+1.2.2,Create and manage datastores,1,4575
+1.2.3,Create and manage compute targets,1,6113
+1.2.4,Set up Git integration for source control,1,6184
+2.1.1,Use automated machine learning for tabular data,1,2610
+2.1.2,Use automated machine learning for computer vision,1,2302
+2.1.3,Use automated machine learning for natural language processing,1,2693
+2.1.4,"Select and understand training options, including preprocessing and algorithms",1,4603
+2.1.5,"Evaluate an automated machine learning run, including responsible AI guidelines",1,3533
+2.2.1,Use the terminal to configure a compute instance,1,3285
+2.2.2,Access and wrangle data in notebooks,1,3994
+2.2.3,Wrangle data interactively with attached Synapse Spark pools and serverless Spark compute,1,4003
+2.2.4,Retrieve features from a feature store to train a model,1,4253
+2.2.5,Track model training by using MLflow,1,4055
+2.2.6,"Evaluate a model, including responsible AI guidelines",1,4045
+2.3.1,Select a sampling method,1,4054
+2.3.2,Define the search space,1,3872
+2.3.3,Define the primary metric,1,5138
+2.3.4,Define early termination options,1,6051
+3.1.1,Consume data in a job,1,4687
+3.1.2,Configure compute for a job run,1,4257
+3.1.3,Configure an environment for a job run,1,4306
+3.1.4,Track model training with MLflow in a job run,1,4061
+3.1.5,Define parameters for a job,1,3741
+3.1.6,Run a script as a job,1,3883
+3.1.7,Use logs to troubleshoot job run errors,1,4527
+3.2.1,Create custom components,1,4604
+3.2.2,Create a pipeline,1,4953
+3.2.3,Pass data between steps in a pipeline,1,4661
+3.2.4,Run and schedule a pipeline,1,4378
+3.2.5,Monitor and troubleshoot pipeline runs,1,4964
+3.3.1,Define the signature in the MLmodel file,1,4384
+3.3.2,Package a feature retrieval specification with the model artifact,1,4052
+3.3.3,Register an MLflow model,1,4754
+3.3.4,Assess a model by using responsible AI principles,1,6834
+4.1.1,Select and deploy a language model from the model catalog,1,5508
+4.1.2,Compare language models using benchmarks,1,5376
+4.1.3,Test a deployed language model in the playground,1,4480
+4.1.4,Select an optimization approach,1,6132
+4.2.1,Test prompts with manual evaluation,1,3735
+4.2.2,Define and track prompt variants,1,3556
+4.2.3,Create prompt templates,1,3555
+4.2.4,Define chaining logic with the prompt flow SDK,1,4263
+4.2.5,Use tracing to evaluate your flow,1,3847
+4.3.1,"Prepare data for RAG, including cleaning, chunking, and embedding",1,5166
+4.3.2,Configure a vector store,1,5216
+4.3.3,Configure an Azure AI Search-based index store,1,4332
+4.3.4,Evaluate your RAG solution,1,4697
+4.4.1,Prepare data for fine-tuning,1,4383
+4.4.2,Select an appropriate base model,1,3558
+4.4.3,Run a fine-tuning job,1,4007
+4.4.4,Evaluate your fine-tuned model,1,4669

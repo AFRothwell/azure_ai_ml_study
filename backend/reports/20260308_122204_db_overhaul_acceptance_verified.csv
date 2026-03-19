@@ -1,0 +1,8 @@
+criterion_id,criterion,status,details
+C1,Active DB-first workflow ready (schema present),PASS,required tables present
+C3,bank_runs migrated from archive manifest,PASS,bank_runs rows=11
+C4,Difficulty scores persisted with rubric linkage,PASS,"rubric_versions=2, question_difficulty_scores=660"
+C5,Reports registered in report_snapshots,PASS,report_snapshots rows=241
+C6,DB exports can be generated under export/,PASS,export files=4
+C2,Legacy reconciliation has zero unresolved missing,PASS,"{""missing"": ""1"", ""present_current"": ""0"", ""present_noncurrent_version"": ""0"", ""retired_origin"": ""0""}"
+C7,README/checklist reflect current paths and process,FAIL,docs still contain stale process/path references

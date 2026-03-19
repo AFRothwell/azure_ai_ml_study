@@ -1,0 +1,2 @@
+run_timestamp_utc,bank_rows,difficulty_source,hardness_pass_rate_percent,integrity_adjusted_pass_rate_percent,integrity_adjusted_pass_count,mean_difficulty_score,median_difficulty_score,short_stem_rate_percent,short_stem_count,anti_pattern_total,exact_duplicate_rate_percent,exact_duplicate_count,near_duplicate_rate_percent,near_duplicate_count
+2026-03-08T12:21:56Z,220,difficulty_audit,100.000,100.000,220,26.036,26.000,0.909,2,0,3.636,8,7.273,16

@@ -1,0 +1,19 @@
+{
+  "ref": "2.1.1",
+  "slug": "metric_tradeoff",
+  "title": "Precision-Recall Tradeoff Across Candidate Models",
+  "x_label": "Recall",
+  "y_label": "Precision",
+  "series": [
+    {
+      "label": "Model A",
+      "x": [0.42, 0.55, 0.68, 0.77, 0.84],
+      "y": [0.93, 0.88, 0.81, 0.72, 0.64]
+    },
+    {
+      "label": "Model B",
+      "x": [0.36, 0.50, 0.63, 0.74, 0.86],
+      "y": [0.95, 0.91, 0.85, 0.79, 0.70]
+    }
+  ]
+}

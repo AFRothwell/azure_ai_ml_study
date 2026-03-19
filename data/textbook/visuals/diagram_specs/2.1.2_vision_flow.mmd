@@ -1,0 +1,8 @@
+flowchart LR
+    A["Curate Image Dataset"] --> B["Label And Validate Annotations"]
+    B --> C["Configure Vision AutoML Task"]
+    C --> D["Train Candidate Models"]
+    D --> E["Evaluate mAP And Cohort Errors"]
+    E --> F{"Deployment Gate"}
+    F -->|Pass| G["Promote Model Version"]
+    F -->|Fail| A

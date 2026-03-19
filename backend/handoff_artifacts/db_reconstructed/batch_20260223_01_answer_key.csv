@@ -1,0 +1,145 @@
+question_id,question_type,selection_instruction,correct_answers,correct_count,subsection_refs,rationale_text,rationale_links
+Q1,SingleSelect,Select one answer.,C,1,1.1.1,"Correct Answer: C
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option C is key because standardize schema and handle missing target values before training. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option A: Convert all columns to string to avoid schema mismatch. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option B: Train immediately and let the algorithm infer target semantics. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: Drop `event_time` and keep all other rows unchanged. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Identify the structure and format for datasets: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q2,SingleSelect,Select one answer.,D,1,1.1.2,"Correct Answer: D
+
+Why Correct: D is correct because it separates interactive development from scalable job execution, which is the core requirement in this scenario. A compute instance is appropriate for notebooks and ad hoc exploration during work hours, while a dedicated autoscaling cluster is the right target for scheduled GPU training jobs at night. This split gives better cost control, cleaner resource isolation, and clearer run governance than forcing both workloads onto one compute pattern.
+
+It also improves reproducibility and auditability: training runs can be submitted through controlled job definitions on cluster infrastructure, while development remains flexible without polluting production execution surfaces. Operationally, this architecture avoids both chronic overprovisioning and underpowered batch execution.
+
+Why Others Are Wrong: A: One always-on GPU compute instance for all workloads is expensive and does not scale well for parallel scheduled training. It also mixes interactive and batch behavior in a way that weakens operational control.
+
+B: Managed online endpoints are for model serving, not notebook authoring or training job orchestration, so this is a service-type mismatch.
+
+C: A single autoscaling cluster for notebooks and training can create resource contention and poorer interactive experience, while reducing separation between exploratory and production-style execution paths.
+
+Concept Anchor: Map compute to workload intent: interactive authoring on compute instances, repeatable scalable training on autoscaling clusters, and online endpoints for inference serving. That separation improves cost efficiency, reproducibility, and change-control clarity across the ML lifecycle.",[]
+Q3,SingleSelect,Select one answer.,A,1,1.2.2,Correct Answer: A | Why Correct: Identity based datastore access avoids embedded secrets and supports centralized governance. | Why Others Are Wrong: A embeds secrets C is manual and brittle and D is insecure. | Concept Anchor: Secure datastore authentication with RBAC.,[]
+Q4,YesNo,Select one answer.,Yes,1,1.2.4,Correct Answer: Yes | Why Correct: PR review plus commit SHA logging provides traceable code lineage for model runs. | Why Others Are Wrong: No is incorrect because the proposal directly satisfies traceability requirements. | Concept Anchor: Source control traceability for ML assets.,[]
+Q5,SingleSelect,Select one answer.,B,1,2.1.1|2.1.4,"Correct Answer: B
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option B is key because classification with an imbalance-aware metric such as auc weighted. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option A: Forecasting with horizon set to 30. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option C: Regression with MAE as the primary metric. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: Image classification with transfer learning. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q6,SingleSelect,Select one answer.,C,1,2.1.5,"Correct Answer: C
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option C is key because run subgroup fairness evaluation and gate promotion on subgroup outcomes. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option A: Remove subgroup identifiers and skip subgroup fairness review. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option B: Promote immediately because aggregate accuracy improved. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: Increase training epochs and approve release without subgroup checks. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Evaluate an automated machine learning run, including responsible AI guidelines: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q7,SingleSelect,Select one answer.,D,1,2.2.5,"Correct Answer: D
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option D is key because log consistent metric names and key parameters for every run. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option A: Reuse one run name for all experiments. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option B: Keep results only in notebook output cells. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option C: Disable autologging to reduce metadata. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Track model training by using MLflow: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q8,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,2.3.1|2.3.2|2.3.3|2.3.4,Correct Answer: A>B>C>D>E | Why Correct: Define sampling then search space then objective then termination before running sweep. | Why Others Are Wrong: Other orders can misconfigure optimization intent or policy timing. | Concept Anchor: Hyperparameter sweep design sequence.,[]
+Q9,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,2.2.4,"Correct Answer: A-1;B-2;C-3 | Why Correct: Retrieval spec defines lookup semantics, point-in-time joins prevent leakage, and offline datasets preserve reproducible training context. | Why Others Are Wrong: Incorrect pairings break governance and temporal correctness intent. | Concept Anchor: Feature-store leakage prevention.",[]
+Q10,SingleSelect,Select one answer.,A,1,2.3.2,"Correct Answer: A
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option A is key because it removes search diversity and behaves like fixed training. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option B: It typically causes overfitting. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option C: It is invalid because learning rate must be integer. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: It forces Bayesian sampling only. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Define the search space: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q11,SingleSelect,Select one answer.,B,1,3.1.1|3.1.5,Correct Answer: B | Why Correct: `${{inputs.training_data}}` binds the runtime input artifact into the command consistently across submissions. | Why Others Are Wrong: Static/local paths or raw datastore URIs do not provide the same parameterized runtime binding. | Concept Anchor: Command-job input parameterization.,[]
+Q12,MultiSelect,Select all that apply.,B;C;D,3,3.1.3,"Correct Answer: B, C, D
+
+Why Correct: B, C, and D are the reproducibility controls that eliminate environment drift in Azure ML jobs. B is correct because versioned environment references create immutable runtime anchors for retraining and rollback. C is correct because source-controlled environment YAML gives a reviewable history of environment intent and change approvals. D is correct because package pinning removes resolver variability, which otherwise causes different dependency graphs across runs.
+
+Together, these controls satisfy technical and governance requirements: deterministic builds, traceable change history, and repeatable promotion decisions. Without all three, teams often discover that a past run cannot be reproduced exactly, making incident analysis and compliance evidence weak. For CI/CD promotions, the winning pattern is pinned dependencies + versioned environment artifacts + source-controlled definitions.
+
+Why Others Are Wrong: A: Installing latest packages interactively before each run introduces mutable, human-dependent state and breaks deterministic execution. Even when changes are minor, transitive dependency updates can alter behavior, metrics, and latency in ways that are difficult to attribute later. Interactive install flows also bypass normal pull-request review and promotion controls, which weakens auditability and rollback confidence. Security patching should still happen, but through controlled rebuilds of versioned environment definitions that are reviewed, tested, and promoted with traceable evidence, not through ad hoc pre-run mutation.
+
+Concept Anchor: Environment reproducibility requires three locked controls: pinned dependencies, immutable environment versions, and source-controlled environment definitions. Use that trio as a deployment gate. If one is missing, treat the run as non-deterministic and block promotion until the environment lineage is complete.",[]
+Q13,SingleSelect,Select one answer.,C,1,3.2.2|3.2.3,Correct Answer: C | Why Correct: Explicit output to input wiring is robust across refactors and component isolation. | Why Others Are Wrong: B and C rely on fragile conventions and D sacrifices pipeline benefits. | Concept Anchor: Stable pipeline data contracts.,[]
+Q14,SingleSelect,Select one answer.,D,1,3.3.1,Correct Answer: D | Why Correct: Model signature declares expected schema and catches invalid request payload structure early. | Why Others Are Wrong: B C and D do not validate feature schema at scoring interface. | Concept Anchor: MLmodel signature for inference safety.,[]
+Q15,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=B,2,3.1.5,Correct Answer: ___1___=A ___2___=B | Why Correct: Job command placeholders must reference input parameters through `${{inputs.*}}`. | Why Others Are Wrong: Output placeholders and unrelated inputs do not map to provided values. | Concept Anchor: Correct YAML parameter substitution.,[]
+Q16,SingleSelect,Select one answer.,A,1,4.1.1,"Correct Answer: A
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option A is key because deploy from model catalog to a managed online endpoint with governance controls. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option B: Host only on self-managed VMs and control scaling manually. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option C: Use a batch endpoint as the primary runtime for interactive chat traffic. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: Store prompts externally and skip formal model-serving deployment. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Select and deploy a language model from the model catalog: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q17,SingleSelect,Select one answer.,B,1,4.2.2|4.2.5,Correct Answer: B | Why Correct: Holding model settings constant isolates prompt effects and tracing supports fair comparison. | Why Others Are Wrong: A introduces confounding changes and C and D weaken evaluation evidence. | Concept Anchor: Prompt variant experiment design.,[]
+Q18,MultiSelect,Select two answers.,A;B,2,4.3.1,Correct Answer: A B | Why Correct: Cleaning and chunking with metadata are prerequisite RAG preparation steps. | Why Others Are Wrong: C and D degrade retrieval quality and traceability. | Concept Anchor: RAG data preparation pipeline.,[]
+Q19,SingleSelect,Select one answer.,C,1,4.3.3,Correct Answer: C | Why Correct: Vector field plus filterable metadata enables similarity retrieval with structured constraints. | Why Others Are Wrong: B pushes filtering to prompts C fragments metadata and D removes needed schema. | Concept Anchor: Azure AI Search vector index design.,[]
+Q20,MultiSelect,Select all that apply.,A;C;D,3,4.4.3,"Correct Answer: A, C, D
+
+Why Correct: A, C, and D are the expected responses to an overfitting signal where validation loss rises while training loss falls. A is correct because stronger regularization and explicit validation monitoring constrain memorization and improve generalization. C is correct because reducing epochs or using early stopping limits continued over-training once validation quality degrades. D is correct because checkpoint evaluation lets teams keep the best generalizing model state instead of the final epoch by default.
+
+These actions are complementary: they combine prevention (regularization), control (early stopping), and evidence-based model selection (checkpoint review). Together they satisfy governance expectations that overfitting is detected and mitigated before promotion.
+
+Why Others Are Wrong: B: Ignoring validation loss and optimizing only training loss is a textbook anti-pattern in model governance. When validation worsens, continuing unchanged typically increases overfitting risk and produces models that look strong in development logs but fail under real-world data shift. It also weakens audit posture because no credible mitigation is documented despite a clear warning signal. A production-safe response requires acting on validation evidence, not suppressing it.
+
+Concept Anchor: Use a three-step overfitting response policy: detect with validation trends, mitigate with regularization/early stopping, and select based on best validation checkpoint. If training and validation diverge, promotion should pause until a documented mitigation path is applied and validated.",[]

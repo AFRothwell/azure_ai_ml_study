@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "source_syllabus_path": "data/syllabus.md",
+  "total_refs": 55,
+  "refs": [
+    {
+      "subsection_ref": "1.1.1",
+      "subsection_title": "Identify the structure and format for datasets",
+      "section_number": "1",
+      "content_char_count": "2940"
+    },
+    {
+      "subsection_ref": "1.1.2",
+      "subsection_title": "Determine the compute specifications for machine learning workloads",
+      "section_number": "1",
+      "content_char_count": "4292"
+    },
+    {
+      "subsection_ref": "1.1.3",
+      "subsection_title": "Select the development approach to train a model",
+      "section_number": "1",
+      "content_char_count": "5512"
+    },
+    {
+      "subsection_ref": "1.2.1",
+      "subsection_title": "Create and manage a workspace",
+      "section_number": "1",
+      "content_char_count": "5334"
+    },
+    {
+      "subsection_ref": "1.2.2",
+      "subsection_title": "Create and manage datastores",
+      "section_number": "1",
+      "content_char_count": "4575"
+    },
+    {
+      "subsection_ref": "1.2.3",
+      "subsection_title": "Create and manage compute targets",
+      "section_number": "1",
+      "content_char_count": "6113"
+    },
+    {
+      "subsection_ref": "1.2.4",
+      "subsection_title": "Set up Git integration for source control",
+      "section_number": "1",
+      "content_char_count": "6184"
+    },
+    {
+      "subsection_ref": "2.1.1",
+      "subsection_title": "Use automated machine learning for tabular data",
+      "section_number": "1",
+      "content_char_count": "2610"
+    },
+    {
+      "subsection_ref": "2.1.2",
+      "subsection_title": "Use automated machine learning for computer vision",
+      "section_number": "1",
+      "content_char_count": "2302"
+    },
+    {
+      "subsection_ref": "2.1.3",
+      "subsection_title": "Use automated machine learning for natural language processing",
+      "section_number": "1",
+      "content_char_count": "2693"
+    },
+    {
+      "subsection_ref": "2.1.4",
+      "subsection_title": "Select and understand training options, including preprocessing and algorithms",
+      "section_number": "1",
+      "content_char_count": "4603"
+    },
+    {
+      "subsection_ref": "2.1.5",
+      "subsection_title": "Evaluate an automated machine learning run, including responsible AI guidelines",
+      "section_number": "1",
+      "content_char_count": "3533"
+    },
+    {
+      "subsection_ref": "2.2.1",
+      "subsection_title": "Use the terminal to configure a compute instance",
+      "section_number": "1",
+      "content_char_count": "3285"
+    },
+    {
+      "subsection_ref": "2.2.2",
+      "subsection_title": "Access and wrangle data in notebooks",
+      "section_number": "1",
+      "content_char_count": "3994"
+    },
+    {
+      "subsection_ref": "2.2.3",
+      "subsection_title": "Wrangle data interactively with attached Synapse Spark pools and serverless Spark compute",
+      "section_number": "1",
+      "content_char_count": "4003"
+    },
+    {
+      "subsection_ref": "2.2.4",
+      "subsection_title": "Retrieve features from a feature store to train a model",
+      "section_number": "1",
+      "content_char_count": "4253"
+    },
+    {
+      "subsection_ref": "2.2.5",
+      "subsection_title": "Track model training by using MLflow",
+      "section_number": "1",
+      "content_char_count": "4055"
+    },
+    {
+      "subsection_ref": "2.2.6",
+      "subsection_title": "Evaluate a model, including responsible AI guidelines",
+      "section_number": "1",
+      "content_char_count": "4045"
+    },
+    {
+      "subsection_ref": "2.3.1",
+      "subsection_title": "Select a sampling method",
+      "section_number": "1",
+      "content_char_count": "4054"
+    },
+    {
+      "subsection_ref": "2.3.2",
+      "subsection_title": "Define the search space",
+      "section_number": "1",
+      "content_char_count": "3872"
+    },
+    {
+      "subsection_ref": "2.3.3",
+      "subsection_title": "Define the primary metric",
+      "section_number": "1",
+      "content_char_count": "5138"
+    },
+    {
+      "subsection_ref": "2.3.4",
+      "subsection_title": "Define early termination options",
+      "section_number": "1",
+      "content_char_count": "6051"
+    },
+    {
+      "subsection_ref": "3.1.1",
+      "subsection_title": "Consume data in a job",
+      "section_number": "1",
+      "content_char_count": "4687"
+    },
+    {
+      "subsection_ref": "3.1.2",
+      "subsection_title": "Configure compute for a job run",
+      "section_number": "1",
+      "content_char_count": "4257"
+    },
+    {
+      "subsection_ref": "3.1.3",
+      "subsection_title": "Configure an environment for a job run",
+      "section_number": "1",
+      "content_char_count": "4306"
+    },
+    {
+      "subsection_ref": "3.1.4",
+      "subsection_title": "Track model training with MLflow in a job run",
+      "section_number": "1",
+      "content_char_count": "4061"
+    },
+    {
+      "subsection_ref": "3.1.5",
+      "subsection_title": "Define parameters for a job",
+      "section_number": "1",
+      "content_char_count": "3741"
+    },
+    {
+      "subsection_ref": "3.1.6",
+      "subsection_title": "Run a script as a job",
+      "section_number": "1",
+      "content_char_count": "3883"
+    },
+    {
+      "subsection_ref": "3.1.7",
+      "subsection_title": "Use logs to troubleshoot job run errors",
+      "section_number": "1",
+      "content_char_count": "4527"
+    },
+    {
+      "subsection_ref": "3.2.1",
+      "subsection_title": "Create custom components",
+      "section_number": "1",
+      "content_char_count": "4604"
+    },
+    {
+      "subsection_ref": "3.2.2",
+      "subsection_title": "Create a pipeline",
+      "section_number": "1",
+      "content_char_count": "4953"
+    },
+    {
+      "subsection_ref": "3.2.3",
+      "subsection_title": "Pass data between steps in a pipeline",
+      "section_number": "1",
+      "content_char_count": "4661"
+    },
+    {
+      "subsection_ref": "3.2.4",
+      "subsection_title": "Run and schedule a pipeline",
+      "section_number": "1",
+      "content_char_count": "4378"
+    },
+    {
+      "subsection_ref": "3.2.5",
+      "subsection_title": "Monitor and troubleshoot pipeline runs",
+      "section_number": "1",
+      "content_char_count": "4964"
+    },
+    {
+      "subsection_ref": "3.3.1",
+      "subsection_title": "Define the signature in the MLmodel file",
+      "section_number": "1",
+      "content_char_count": "4384"
+    },
+    {
+      "subsection_ref": "3.3.2",
+      "subsection_title": "Package a feature retrieval specification with the model artifact",
+      "section_number": "1",
+      "content_char_count": "4052"
+    },
+    {
+      "subsection_ref": "3.3.3",
+      "subsection_title": "Register an MLflow model",
+      "section_number": "1",
+      "content_char_count": "4754"
+    },
+    {
+      "subsection_ref": "3.3.4",
+      "subsection_title": "Assess a model by using responsible AI principles",
+      "section_number": "1",
+      "content_char_count": "6834"
+    },
+    {
+      "subsection_ref": "4.1.1",
+      "subsection_title": "Select and deploy a language model from the model catalog",
+      "section_number": "1",
+      "content_char_count": "5508"
+    },
+    {
+      "subsection_ref": "4.1.2",
+      "subsection_title": "Compare language models using benchmarks",
+      "section_number": "1",
+      "content_char_count": "5376"
+    },
+    {
+      "subsection_ref": "4.1.3",
+      "subsection_title": "Test a deployed language model in the playground",
+      "section_number": "1",
+      "content_char_count": "4480"
+    },
+    {
+      "subsection_ref": "4.1.4",
+      "subsection_title": "Select an optimization approach",
+      "section_number": "1",
+      "content_char_count": "6132"
+    },
+    {
+      "subsection_ref": "4.2.1",
+      "subsection_title": "Test prompts with manual evaluation",
+      "section_number": "1",
+      "content_char_count": "3735"
+    },
+    {
+      "subsection_ref": "4.2.2",
+      "subsection_title": "Define and track prompt variants",
+      "section_number": "1",
+      "content_char_count": "3556"
+    },
+    {
+      "subsection_ref": "4.2.3",
+      "subsection_title": "Create prompt templates",
+      "section_number": "1",
+      "content_char_count": "3555"
+    },
+    {
+      "subsection_ref": "4.2.4",
+      "subsection_title": "Define chaining logic with the prompt flow SDK",
+      "section_number": "1",
+      "content_char_count": "4263"
+    },
+    {
+      "subsection_ref": "4.2.5",
+      "subsection_title": "Use tracing to evaluate your flow",
+      "section_number": "1",
+      "content_char_count": "3847"
+    },
+    {
+      "subsection_ref": "4.3.1",
+      "subsection_title": "Prepare data for RAG, including cleaning, chunking, and embedding",
+      "section_number": "1",
+      "content_char_count": "5166"
+    },
+    {
+      "subsection_ref": "4.3.2",
+      "subsection_title": "Configure a vector store",
+      "section_number": "1",
+      "content_char_count": "5216"
+    },
+    {
+      "subsection_ref": "4.3.3",
+      "subsection_title": "Configure an Azure AI Search-based index store",
+      "section_number": "1",
+      "content_char_count": "4332"
+    },
+    {
+      "subsection_ref": "4.3.4",
+      "subsection_title": "Evaluate your RAG solution",
+      "section_number": "1",
+      "content_char_count": "4697"
+    },
+    {
+      "subsection_ref": "4.4.1",
+      "subsection_title": "Prepare data for fine-tuning",
+      "section_number": "1",
+      "content_char_count": "4383"
+    },
+    {
+      "subsection_ref": "4.4.2",
+      "subsection_title": "Select an appropriate base model",
+      "section_number": "1",
+      "content_char_count": "3558"
+    },
+    {
+      "subsection_ref": "4.4.3",
+      "subsection_title": "Run a fine-tuning job",
+      "section_number": "1",
+      "content_char_count": "4007"
+    },
+    {
+      "subsection_ref": "4.4.4",
+      "subsection_title": "Evaluate your fine-tuned model",
+      "section_number": "1",
+      "content_char_count": "4669"
+    }
+  ]
+}
+

@@ -1,0 +1,4379 @@
+{
+  "version": 1,
+  "source_labs_path": "tools/azure_ai_ml_lab_fetcher/labs_content_data.json",
+  "source_syllabus_path": "data/syllabus.md",
+  "total_labs": 26,
+  "total_subsubsections": 55,
+  "total_snippets": 312,
+  "snippets": [
+    {
+      "snippet_type": "step",
+      "snippet_text": "Sign into the `https://portal.azure.com/`.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.1.1",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-001-01",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Create a new **Azure Machine Learning** resource with the following settings:",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.3",
+        "3.1.2"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-001-02",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the workspace and its associated resources to be created - this typically takes around 5 minutes.",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.1.2",
+        "2.2.3"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-001-03",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Go to the resource group named **rg-dp100-labs**.",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.3",
+        "2.2.3"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-001-04",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Confirm that the resource group contains your Azure Machine Learning workspace, an Application Insights, a Key Vault, and a Storage Account.",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.2",
+        "2.2.3"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-001-05",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select your Azure Machine Learning workspace.",
+      "syllabus_refs": [
+        "2.2.3",
+        "1.1.2",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-001-06",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Launch studio** from the **Overview** page. Another tab will open in your browser to open the Azure Machine Learning studio.",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.2.4",
+        "3.1.7"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-001-07",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Close any pop-ups that appear in the studio.",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.2",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-001-08",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Note the different pages shown on the left side of the studio. If only the symbols are visible in the menu, select the &#9776; icon to expand the menu and explore the names of the pages.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.1.1",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-001-09",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Note the **Authoring** section, which includes **Notebooks**, **Automated ML**, and **Designer**. These are the three ways you can create your own machine learning models within the Azure Machine Learning studio.",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.2.1",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 35,
+      "snippet_id": "lab-001-10",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Note the **Assets** section, which includes **Data**, **Jobs**, and **Models** among other things. Assets are either consumed or created when training or scoring a model. Assets are used to train, deploy, and manage your models and can be versioned to keep track of your history.",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.2.1",
+        "1.2.1"
+      ],
+      "mapping_overlap_score": 45,
+      "snippet_id": "lab-001-11",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Note the **Manage** section, which includes **Compute** among other things. These are infrastructural resources needed to train or deploy a machine learning model.",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.2.1",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 35,
+      "snippet_id": "lab-001-12",
+      "lab_order": 1,
+      "lab_title": "Explore the Azure Machine Learning workspace",
+      "lab_local_file": "001-mslearn-azure-ml-02-Explore-Azure-Machine-Learning.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az extension remove -n azure-cli-ml az extension remove -n ml",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-002-01",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az extension add -n ml -y",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "1.2.1"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-002-02",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az group create --name \"rg-dp100-labs\" --location \"eastus\"",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-002-03",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az ml workspace create --name \"mlw-dp100-labs\" -g \"rg-dp100-labs\"",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-002-04",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az ml compute create --name \"ciXXXX\" --size STANDARD_DS11_V2 --type ComputeInstance -w mlw-dp100-labs -g rg-dp100-labs",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.1.2",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-002-05",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az ml compute create --name \"aml-cluster\" --size STANDARD_DS11_V2 --max-instances 2 --type AmlCompute -w mlw-dp100-labs -g rg-dp100-labs",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.1.2",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-002-06",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "2.2.3",
+        "3.1.3",
+        "3.1.4"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-002-07",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-002-08",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.1.1",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-002-09",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.1.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-002-10",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-002-11",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "2.2.3",
+        "1.2.2",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-002-12",
+      "lab_order": 2,
+      "lab_title": "Explore developer tools for workspace interaction",
+      "lab_local_file": "002-mslearn-azure-ml-02-Explore-developer-tools.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.1.2",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-003-01",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/03 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.4",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-003-02",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml pip install mltable",
+      "syllabus_refs": [
+        "2.2.1",
+        "2.2.3",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-003-03",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.1.2",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-003-04",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.2",
+        "4.1.1",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-003-05",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "4.1.2",
+        "1.1.2",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-003-06",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "4.1.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-003-07",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "2.2.3",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-003-08",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Enter the following commands in the terminal to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-003-09",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Enter the following commands after the repo has been cloned, to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.2.2",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-003-10",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "1.1.2",
+        "2.2.4",
+        "3.1.3"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-003-11",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the new resource group named **rg-dp100-...**.",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.3",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-003-12",
+      "lab_order": 3,
+      "lab_title": "Make data available in Azure Machine Learning",
+      "lab_local_file": "003-mslearn-azure-ml-03-Make-data-available.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az extension remove -n azure-cli-ml az extension remove -n ml",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-004-01",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az extension add -n ml -y",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-004-02",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az group create --name \"rg-dp100-labs\" --location \"eastus\"",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.1.3",
+        "1.2.1"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-004-03",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "az ml workspace create --name \"mlw-dp100-labs\" -g \"rg-dp100-labs\"",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.3",
+        "3.1.2"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-004-04",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "#!/bin/bash # clone repository git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-004-05",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "2.2.1",
+        "2.2.3",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-004-06",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.1.2",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-004-07",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.1.3",
+        "4.1.2",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-004-08",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "4.1.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 31,
+      "snippet_id": "lab-004-09",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "2.2.3",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-004-10",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "To avoid any conflicts with previous versions, remove any ML CLI extensions (both version 1 and 2) by running this command in the terminal:",
+      "syllabus_refs": [
+        "2.3.4",
+        "1.1.3",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 35,
+      "snippet_id": "lab-004-11",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Install the Azure Machine Learning (v2) extension with the following command:",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-004-12",
+      "lab_order": 4,
+      "lab_title": "Work with compute resources in Azure Machine Learning",
+      "lab_local_file": "004-mslearn-azure-ml-04-Work-with-compute.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-005-01",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/04 ./setup.sh",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.1",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-005-02",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "2.2.1",
+        "1.1.3",
+        "2.2.3"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-005-03",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-005-04",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.1.2",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-005-05",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.1.3",
+        "4.1.2",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-005-06",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "4.1.1",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-005-07",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "1.1.2",
+        "1.2.1",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-005-08",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.1",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-005-09",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.2.2",
+        "3.1.7"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-005-10",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "3.1.2",
+        "1.1.2",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-005-11",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.1.2",
+        "1.1.3",
+        "1.2.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-005-12",
+      "lab_order": 5,
+      "lab_title": "Work with environments in Azure Machine Learning",
+      "lab_local_file": "005-mslearn-azure-ml-04-Work-with-environments.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-006-01",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/05 ./setup.sh",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "3.2.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-006-02",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.1.2",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-006-03",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-006-04",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "3.2.2",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 30,
+      "snippet_id": "lab-006-05",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "2.2.3",
+        "2.1.4",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-006-06",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-006-07",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the setup.sh script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-006-08",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.3.4",
+        "3.2.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-006-09",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.2.3",
+        "3.2.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-006-10",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the Azure Machine Learning workspace, and in its **Overview** page, select **Launch studio**. Another tab will open in your browser to open the Azure Machine Learning studio.",
+      "syllabus_refs": [
+        "1.1.3",
+        "3.2.1",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-006-11",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Close any pop-ups that appear in the studio.",
+      "syllabus_refs": [
+        "1.1.3",
+        "3.2.1",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-006-12",
+      "lab_order": 6,
+      "lab_title": "Train a model with the Azure Machine Learning Designer",
+      "lab_local_file": "006-mslearn-azure-ml-05-Designer-train-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-007-01",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/06 ./setup.sh",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.1",
+        "2.1.3"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-007-02",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-007-03",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-007-04",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.2",
+        "2.1.1",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 31,
+      "snippet_id": "lab-007-05",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-007-06",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.1",
+        "2.1.2"
+      ],
+      "mapping_overlap_score": 32,
+      "snippet_id": "lab-007-07",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "2.1.3",
+        "2.1.4",
+        "2.1.5"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-007-08",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.3"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-007-09",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-007-10",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.3",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-007-11",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.3",
+        "2.1.5"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-007-12",
+      "lab_order": 7,
+      "lab_title": "Find the best classification model with Automated Machine Learning",
+      "lab_local_file": "007-mslearn-azure-ml-06-AutoML-classification-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-008-01",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/07 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.5",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-008-02",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml==1.27.1 mlflow==2.22.0 azureml-core==1.51.0 azureml-defaults==1.51.0 azureml-mlflow==1.51.0 azureml-telemetry==1.51.0 scikit-learn==1.5.1",
+      "syllabus_refs": [
+        "3.1.4",
+        "2.2.5",
+        "4.4.3"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-008-03",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-008-04",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-008-05",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.1.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-008-06",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.3.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-008-07",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "2.2.4",
+        "2.2.6"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-008-08",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.2.3",
+        "2.2.5"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-008-09",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.5",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-008-10",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "2.2.5",
+        "2.3.4",
+        "3.1.4"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-008-11",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.2.3",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-008-12",
+      "lab_order": 8,
+      "lab_title": "Track model training in notebooks with MLflow",
+      "lab_local_file": "008-mslearn-azure-ml-07-Notebooks-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-009-01",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/08 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.1.7",
+        "3.2.1"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-009-02",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "3.1.7",
+        "3.2.1",
+        "4.4.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-009-03",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-009-04",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "> sudo add-apt-repository ppa:ubuntu-toolchain-r/test > sudo apt-get update > sudo apt-get upgrade libstdc++6 >",
+      "syllabus_refs": [
+        "3.2.1",
+        "3.2.2",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-009-05",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/08/src/ python train-model-parameters.py --training_data diabetes.csv",
+      "syllabus_refs": [
+        "2.3.4",
+        "3.2.1",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-009-06",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 30,
+      "snippet_id": "lab-009-07",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "2.1.4"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-009-08",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.3.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 34,
+      "snippet_id": "lab-009-09",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "3.1.7",
+        "2.1.4",
+        "3.2.1"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-009-10",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.2.1",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-009-11",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.1.7",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 31,
+      "snippet_id": "lab-009-12",
+      "lab_order": 9,
+      "lab_title": "Run a training script as a command job in Azure Machine Learning",
+      "lab_local_file": "009-mslearn-azure-ml-08-Script-command-job.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-010-01",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/08 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.5",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-010-02",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "3.1.4",
+        "4.4.3",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-010-03",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-010-04",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-010-05",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-010-06",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.3.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-010-07",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.1.2",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-010-08",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.2.3",
+        "3.1.4"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-010-09",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-010-10",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "2.3.4",
+        "2.2.5",
+        "3.1.3"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-010-11",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.2.4",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-010-12",
+      "lab_order": 10,
+      "lab_title": "Use MLflow to track training jobs",
+      "lab_local_file": "010-mslearn-azure-ml-08-Script-mlflow-tracking.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-011-01",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/09 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.1.1",
+        "2.3.1"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-011-02",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "3.1.4",
+        "2.2.3",
+        "2.3.1"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-011-03",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-011-04",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "2.3.4",
+        "4.1.2",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-011-05",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "2.1.4",
+        "2.3.1",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-011-06",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "2.3.1",
+        "2.3.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-011-07",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "2.1.4",
+        "2.2.3",
+        "2.2.6"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-011-08",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.2",
+        "3.1.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-011-09",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "2.3.2"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-011-10",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "2.3.4",
+        "2.3.1",
+        "2.3.2"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-011-11",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.3",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-011-12",
+      "lab_order": 11,
+      "lab_title": "Perform hyperparameter tuning with a sweep job",
+      "lab_local_file": "011-mslearn-azure-ml-09-Hyperparameter-tuning.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-012-01",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/09 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.2",
+        "1.2.4",
+        "3.1.7"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-012-02",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "2.2.1",
+        "3.1.7",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-012-03",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-012-04",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.1.1",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-012-05",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.2",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-012-06",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.2",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-012-07",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "1.2.2",
+        "3.1.7",
+        "4.1.4"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-012-08",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.1",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-012-09",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.2.2",
+        "3.1.7"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-012-10",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "3.1.7",
+        "1.1.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-012-11",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.2.2",
+        "1.1.3",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-012-12",
+      "lab_order": 12,
+      "lab_title": "Run pipelines in Azure Machine Learning",
+      "lab_local_file": "012-mslearn-azure-ml-09-Run-pipelines.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-013-01",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/10 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.6",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-013-02",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "2.2.1",
+        "2.2.3",
+        "2.2.6"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-013-03",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-013-04",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.2.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-013-05",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "2.1.4",
+        "1.2.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-013-06",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "4.1.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-013-07",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "2.1.4",
+        "2.2.6",
+        "4.4.1"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-013-08",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-013-09",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.3.4",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-013-10",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "3.1.3",
+        "2.2.6",
+        "3.1.2"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-013-11",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.1.2",
+        "1.2.1",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-013-12",
+      "lab_order": 13,
+      "lab_title": "Create and explore the Responsible AI dashboard",
+      "lab_local_file": "013-mslearn-azure-ml-10-Create-explore-responsible-ai-dashboard.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-014-01",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/10 ./setup.sh",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.5",
+        "3.1.6"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-014-02",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "4.4.3",
+        "3.1.4",
+        "2.2.5"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-014-03",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-014-04",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-014-05",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.1.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-014-06",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.3.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-014-07",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "2.2.6",
+        "1.2.1",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-014-08",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.5",
+        "3.1.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-014-09",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.2.5",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-014-10",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "2.2.5",
+        "2.3.4",
+        "4.4.3"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-014-11",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.4",
+        "1.2.2"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-014-12",
+      "lab_order": 14,
+      "lab_title": "Log and register models with MLflow",
+      "lab_local_file": "014-mslearn-azure-ml-10-Log-mlflow-models.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-015-01",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/11 ./setup.sh",
+      "syllabus_refs": [
+        "4.4.3",
+        "1.2.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 10,
+      "snippet_id": "lab-015-02",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "4.4.3",
+        "2.2.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-015-03",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-015-04",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.1.2",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-015-05",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "4.1.2",
+        "2.1.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-015-06",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.1.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-015-07",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.2.3",
+        "2.1.4"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-015-08",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.4.3",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-015-09",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "4.4.3"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-015-10",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "2.3.4",
+        "4.4.3",
+        "3.1.2"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-015-11",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.1.2",
+        "1.2.1"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-015-12",
+      "lab_order": 15,
+      "lab_title": "Deploy a model to a batch endpoint",
+      "lab_local_file": "015-mslearn-azure-ml-11-Deploy-batch-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r azure-ml-labs -f git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.2.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-016-01",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd azure-ml-labs/Labs/11 ./setup.sh",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.2.4",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-016-02",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pip uninstall azure-ai-ml pip install azure-ai-ml",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.4.3",
+        "2.2.3"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-016-03",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.2.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-016-04",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a browser, open the Azure portal at `https://portal.azure.com/`, signing in with your Microsoft account.",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.1.2",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-016-05",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the \\[>_] (*Cloud Shell*) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.1.3",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-016-06",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Bash** if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (*Bash* or *PowerShell*).",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.1.3",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-016-07",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Check that the correct subscription is specified and that **No storage account required** is selected. Select **Apply**.",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.2.4",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-016-08",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the terminal, enter the following commands to clone this repo:",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.1.1",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-016-09",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "After the repo has been cloned, enter the following commands to change to the folder for this lab and run the **setup.sh** script it contains:",
+      "syllabus_refs": [
+        "1.2.4",
+        "2.3.4",
+        "3.1.7"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-016-10",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the script to complete - this typically takes around 5-10 minutes.",
+      "syllabus_refs": [
+        "2.3.4",
+        "4.1.1",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-016-11",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the Azure portal, navigate to the Azure Machine Learning workspace named **mlw-dp100-...**.",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.2.4",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-016-12",
+      "lab_order": 16,
+      "lab_title": "Deploy a model to a managed online endpoint",
+      "lab_local_file": "016-mslearn-azure-ml-11-Deploy-online-endpoint.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "You are a history teacher who can answer questions about past events all around the world.",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.3.1",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-017-01",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.3.4",
+        "4.3.2"
+      ],
+      "mapping_overlap_score": 30,
+      "snippet_id": "lab-017-02",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Review the information on the home page.",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.3.1",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-017-03",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the home page, in the **Explore models and capabilities** section, search for the `gpt-4o` model; which we'll use in our project.",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.3.1",
+        "2.1.3"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-017-04",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the search results, select the **gpt-4o** model to see its details, and then at the top of the page for the model, select **Use this model**.",
+      "syllabus_refs": [
+        "1.1.3",
+        "2.1.4",
+        "3.1.6"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-017-05",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When prompted to create a project, enter a valid name for your project and expand **Advanced options**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.1.3",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-017-06",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Customize** and specify the following settings for your project:",
+      "syllabus_refs": [
+        "1.1.2",
+        "1.2.3",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-017-07",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Create** and wait for your project to be created. If prompted, deploy the gpt-4o model using the **Global standard** deployment type and customize the deployment details to set a **Tokens per minute rate limit** of 50K (or the maximum available if less than 50K).",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 30,
+      "snippet_id": "lab-017-08",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When your project is created, the chat playground will be opened automatically so you can test your model:",
+      "syllabus_refs": [
+        "1.1.2",
+        "4.1.3",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-017-09",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the navigation pane on the left, select **Overview** to see the main page for your project; which looks like this:",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.1.3",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-017-10",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "At the bottom of the navigation pane on the left, select **Management center**. The management center is where you can configure settings at both the *resource* and *project* levels; which are both shown in the navigation pane.",
+      "syllabus_refs": [
+        "1.1.2",
+        "1.1.3",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-017-11",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the navigation pane, in the section for your Foundry resource, select the **Overview** page to view its details.",
+      "syllabus_refs": [
+        "1.2.3",
+        "2.1.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-017-12",
+      "lab_order": 17,
+      "lab_title": "Prepare for an AI development project",
+      "lab_local_file": "017-mslearn-ai-studio-01-Explore-ai-studio.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "I have a fox, a chicken, and a bag of grain that I need to take over a river in a boat. I can only take one thing at a time. If I leave the chicken and the grain unattended, the chicken will eat the grain. If I leave the fox and the chicken unattended, the fox will eat the chicken. How can I get all three things across the river without anything being eaten?",
+      "syllabus_refs": [
+        "4.1.4",
+        "2.3.1",
+        "3.3.3"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-018-01",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "Explain your reasoning.",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "4.4.2"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-018-02",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "I have a fox, a chicken, and a bag of grain that I need to take over a river in a boat. I can only take one thing at a time. If I leave the chicken and the grain unattended, the chicken will eat the grain. If I leave the fox and the chicken unattended, the fox will eat the chicken. How can I get all three things across the river without anything being eaten?",
+      "syllabus_refs": [
+        "4.1.4",
+        "2.3.1",
+        "3.3.3"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-018-03",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "Explain your reasoning.",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "4.4.2"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-018-04",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "I have 53 socks in my drawer: 21 identical blue, 15 identical black and 17 identical red. The lights are out, and it is completely dark. How many socks must I take out to make 100 percent certain I have at least one pair of black socks?",
+      "syllabus_refs": [
+        "3.3.4",
+        "2.3.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-018-05",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 37,
+      "snippet_id": "lab-018-06",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Review the information on the home page.",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.1.1",
+        "4.3.1"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-018-07",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the home page, in the **Explore models and capabilities** section, search for the `gpt-4o` model; which we'll use in our project.",
+      "syllabus_refs": [
+        "4.1.1",
+        "1.2.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-018-08",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the search results, select the **gpt-4o** model to see its details.",
+      "syllabus_refs": [
+        "2.1.4",
+        "3.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-018-09",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Read the description and review the other information available on the **Details** tab.",
+      "syllabus_refs": [
+        "3.3.4",
+        "2.1.5",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-018-10",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "On the **gpt-4o** page, view the **Benchmarks** tab to see how the model compares across some standard performance benchmarks with other models that are used in similar scenarios.",
+      "syllabus_refs": [
+        "3.3.4",
+        "2.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-018-11",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Use the back arrow (**&larr;**) next to the **gpt-4o** page title to return to the model catalog.",
+      "syllabus_refs": [
+        "4.3.1",
+        "4.4.2",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-018-12",
+      "lab_order": 18,
+      "lab_title": "Choose and deploy a language model",
+      "lab_local_file": "018-mslearn-ai-studio-02-Explore-model-catalog.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r mslearn-ai-foundry -f git clone https://github.com/microsoftlearning/mslearn-ai-studio mslearn-ai-foundry",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-019-01",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd mslearn-ai-foundry/labfiles/chat-app/python ls -a -l",
+      "syllabus_refs": [
+        "3.1.7",
+        "4.2.1",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-019-02",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "python -m venv labenv ./labenv/bin/Activate.ps1 pip install -r requirements.txt azure-identity azure-ai-projects openai",
+      "syllabus_refs": [
+        "2.2.1",
+        "3.1.7",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-019-03",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "# Add references from azure.identity import DefaultAzureCredential from azure.ai.projects import AIProjectClient from openai import AzureOpenAI",
+      "syllabus_refs": [
+        "3.1.7",
+        "1.2.4",
+        "4.2.1"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-019-04",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "# Initialize the project client project_client = AIProjectClient( credential=DefaultAzureCredential( exclude_environment_credential=True, exclude_managed_identity_credential=True ), endpoint=project_endpoint, )",
+      "syllabus_refs": [
+        "4.4.4",
+        "1.2.4",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 10,
+      "snippet_id": "lab-019-05",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "# Get a chat client openai_client = project_client.get_openai_client(api_version=\"2024-10-21\")",
+      "syllabus_refs": [
+        "3.1.7",
+        "4.1.3",
+        "4.4.4"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-019-06",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "# Initialize prompt with system message prompt = [ {\"role\": \"system\", \"content\": \"You are a helpful AI assistant that answers questions.\"} ]",
+      "syllabus_refs": [
+        "4.2.3",
+        "4.1.3",
+        "4.2.2"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-019-07",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "# Get a chat completion prompt.append({\"role\": \"user\", \"content\": input_text}) response = openai_client.chat.completions.create( model=model_deployment, messages=prompt) completion = response.choices[0].message.content print(completion) prompt.append({\"role\": \"assistant\", \"content\": completion})",
+      "syllabus_refs": [
+        "4.1.3",
+        "4.2.3",
+        "4.4.1"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-019-08",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 31,
+      "snippet_id": "lab-019-09",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the home page, in the **Explore models and capabilities** section, search for the `gpt-4o` model; which we'll use in our project.",
+      "syllabus_refs": [
+        "1.2.4",
+        "3.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-019-10",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the search results, select the **gpt-4o** model to see its details, and then at the top of the page for the model, select **Use this model**.",
+      "syllabus_refs": [
+        "4.4.4",
+        "2.1.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-019-11",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When prompted to create a project, enter a valid name for your project and expand **Advanced options**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "2.2.4",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-019-12",
+      "lab_order": 19,
+      "lab_title": "Create a generative AI chat app",
+      "lab_local_file": "019-mslearn-ai-studio-02a-AI-foundry-sdk.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "# system: **Objective**: Assist users with travel-related inquiries, offering tips, advice, and recommendations as a knowledgeable travel agent. **Capabilities**: - Provide up-to-date travel information, including destinations, accommodations, transportation, and local attractions. - Offer personalized travel suggestions based on user preferences, budget, and travel dates. - Share tips on packing, safety, and navigating travel disruptions. - Help with itinerary planning, including optimal rou...",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.1.3",
+        "4.3.4"
+      ],
+      "mapping_overlap_score": 56,
+      "snippet_id": "lab-020-01",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "4.2.3",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 33,
+      "snippet_id": "lab-020-02",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the browser, navigate to `https://ai.azure.com/managementCenter/allResources` and select **Create new**. Then choose the option to create a new **AI hub resource**.",
+      "syllabus_refs": [
+        "3.1.3",
+        "4.1.1",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-020-03",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the **Create a project** wizard, enter a valid name for your project, and select the option to create a new hub. Then use the **Rename hub** link to specify a valid name for your new hub, expand **Advanced options**, and specify the following settings for your project:",
+      "syllabus_refs": [
+        "1.2.3",
+        "3.1.3",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-020-04",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for your project to be created.",
+      "syllabus_refs": [
+        "4.2.5",
+        "4.1.3",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-020-05",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a new browser tab, open the [Azure portal](https://portal.azure.com) at `https://portal.azure.com`, signing in with your Azure credentials if prompted; and view the resource group containing your Azure AI hub resources.",
+      "syllabus_refs": [
+        "1.2.3",
+        "1.2.1",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-020-06",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the **Foundry** resource for your hub to open it. Then expand its **Resource Management** section and select the **Identity** page:",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.1.4",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-020-07",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "If the status of the system assigned identity is **Off**, switch it **On** and save your changes. Then wait for the change of status to be confirmed.",
+      "syllabus_refs": [
+        "4.1.3",
+        "4.2.2",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-020-08",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Return to the resource group page, and then select the **Storage account** resource for your hub and view its **Access Control (IAM)** page:",
+      "syllabus_refs": [
+        "1.2.1",
+        "4.2.3",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-020-09",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Add a role assignment to the `Storage blob data reader` role for the managed identity used by your Foundry project resource:",
+      "syllabus_refs": [
+        "1.2.1",
+        "1.2.2",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-020-10",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When you've reviewed and assigned the role access to allow the Foundry managed identity to read blobs in the storage account, close the Azure portal tab and return to the Foundry portal.",
+      "syllabus_refs": [
+        "1.2.2",
+        "4.1.1",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-020-11",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the pane on the left for your project, in the **My assets** section, select the **Models + endpoints** page.",
+      "syllabus_refs": [
+        "4.1.3",
+        "3.3.4",
+        "4.1.4"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-020-12",
+      "lab_order": 20,
+      "lab_title": "Use a prompt flow to manage conversation in a chat app",
+      "lab_local_file": "020-mslearn-ai-studio-03-Use-prompt-flow-chat.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "system: Your task is to find entities of a certain type from the given text content. If there're multiple entities, please return them all with comma separated, e.g. \"entity1, entity2, entity3\". You should only return the entity list, nothing else. If there's no such entity, please return \"None\". user: Entity type: {{entity_type}} Text content: {{text}} Entities:",
+      "syllabus_refs": [
+        "4.2.1",
+        "3.3.4",
+        "4.3.4"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-021-01",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "from typing import List from promptflow import tool @tool def cleansing(entities_str: str) -> List[str]: # Split, remove leading and trailing spaces/tabs/dots parts = entities_str.split(\",\") cleaned_parts = [part.strip(\" \\t.\\\"\") for part in parts] entities = [part for part in cleaned_parts if len(part) > 0] return entities",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.2.1",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-021-02",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open [https://ai.azure.com](https://ai.azure.com) and sign in using your Azure credentials.",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.1.3",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-021-03",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the home page, select **+ Create project**.",
+      "syllabus_refs": [
+        "3.3.4",
+        "2.1.3",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-021-04",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the **Create a project** wizard you can see all the Azure resources that will be automatically created with your project, or you can customize the following settings by selecting **Customize** before selecting **Create**:",
+      "syllabus_refs": [
+        "1.1.2",
+        "2.1.3",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-021-05",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "If you selected **Customize**, select **Next** and review your configuration.",
+      "syllabus_refs": [
+        "2.1.3",
+        "2.1.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-021-06",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Create** and wait for the process to complete.",
+      "syllabus_refs": [
+        "2.1.3",
+        "3.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-021-07",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the navigation pane on the left, under **My assets**, select the **Models + endpoints** page.",
+      "syllabus_refs": [
+        "2.1.3",
+        "4.1.3",
+        "3.3.3"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-021-08",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **+ Deploy model** and **Deploy base model**.",
+      "syllabus_refs": [
+        "4.1.4",
+        "2.1.3",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-021-09",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Create a new deployment of the **gpt-4** model with the following settings by selecting **Customize** in the deployment details:",
+      "syllabus_refs": [
+        "4.4.4",
+        "2.1.3",
+        "1.2.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-021-10",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the navigation pane on the left, under **Build and customize**, select **Prompt flow**.",
+      "syllabus_refs": [
+        "2.1.3",
+        "3.3.4",
+        "2.1.4"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-021-11",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **+ Create** to create a new flow.",
+      "syllabus_refs": [
+        "2.1.3",
+        "3.1.2",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-021-12",
+      "lab_order": 21,
+      "lab_title": "Use prompt flow for Named Entity Recognition (NER)",
+      "lab_local_file": "021-mslearn-ai-studio-03b-Use-prompt-flow-NER.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "rm -r mslearn-ai-foundry -f git clone https://github.com/microsoftlearning/mslearn-ai-studio mslearn-ai-foundry",
+      "syllabus_refs": [
+        "1.2.4",
+        "4.1.1",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-022-01",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "cd mslearn-ai-foundry/labfiles/rag-app/python",
+      "syllabus_refs": [
+        "3.2.1",
+        "4.1.1",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-022-02",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "python -m venv labenv ./labenv/bin/Activate.ps1 pip install -r requirements.txt openai",
+      "syllabus_refs": [
+        "2.2.1",
+        "4.1.1",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-022-03",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.3.4",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 37,
+      "snippet_id": "lab-022-04",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the browser, navigate to `https://ai.azure.com/managementCenter/allResources` and select **Create new**. Then choose the option to create a new **AI hub resource**.",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.1.3",
+        "2.2.4"
+      ],
+      "mapping_overlap_score": 27,
+      "snippet_id": "lab-022-05",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the **Create a project** wizard, enter a valid name for your project, and select the option to create a new hub. Then use the **Rename hub** link to specify a valid name for your new hub, expand **Advanced options**, and specify the following settings for your project:",
+      "syllabus_refs": [
+        "3.1.3",
+        "1.2.3",
+        "2.1.4"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-022-06",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for your project to be created, and then navigate to your project.",
+      "syllabus_refs": [
+        "2.2.4",
+        "3.1.6",
+        "3.2.1"
+      ],
+      "mapping_overlap_score": 15,
+      "snippet_id": "lab-022-07",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In your project inside the Foundry portal, select **Model catalog** from the navigation pane on the left.",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-022-08",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "On the filter panel, select the **Collections** and insert `OpenAI` to filter by **OpenAI** collections only.",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.2.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-022-09",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Search for `text-embedding-ada-002`, select it, and then on the detail page select **Use this model**. If a pop-up with purchase options appears, select the **Direct from Azure models** option.",
+      "syllabus_refs": [
+        "2.1.4",
+        "1.1.3",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 28,
+      "snippet_id": "lab-022-10",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Use the following settings by selecting **Customize** in the Deploy model wizard:",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.1.4",
+        "4.2.3"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-022-11",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Return to the **Models catalog** page and repeat the previous steps to deploy a **gpt-4o** model using a **Global Standard** deployment of the most recent version with a TPM rate limit of **50K** (or the maximum available in your subscription if less than 50K).",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "3.3.3"
+      ],
+      "mapping_overlap_score": 33,
+      "snippet_id": "lab-022-12",
+      "lab_order": 22,
+      "lab_title": "Create a generative AI app that uses your own data",
+      "lab_local_file": "022-mslearn-ai-studio-04-Use-own-data.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "You are an AI assistant that helps people plan their travel.",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.1.3",
+        "4.1.4"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-023-01",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "You are an AI travel assistant that helps people plan their trips. Your objective is to offer support for travel-related inquiries, such as visa requirements, weather forecasts, local attractions, and cultural norms. You should not provide any hotel, flight, rental car or restaurant recommendations. Ask engaging questions to help someone plan their trip and think about what they want to do on their holiday.",
+      "syllabus_refs": [
+        "4.4.1",
+        "4.3.1",
+        "2.2.6"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-023-02",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "{\"messages\": [ {\"role\": \"system\", \"content\": \"You are an AI travel assistant that helps people plan their trips. Your objective is to offer support for travel-related inquiries, such as visa requirements, weather forecasts, local attractions, and cultural norms. You should not provide any hotel, flight, rental car or restaurant recommendations. Ask engaging questions to help someone plan their trip and think about what they want to do on their holiday.\"}, {\"role\": \"user\", \"content\": \"What's a...",
+      "syllabus_refs": [
+        "4.2.3",
+        "4.4.1",
+        "4.3.1"
+      ],
+      "mapping_overlap_score": 42,
+      "snippet_id": "lab-023-03",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "You are an AI travel assistant that helps people plan their trips. Your objective is to offer support for travel-related inquiries, such as visa requirements, weather forecasts, local attractions, and cultural norms. You should not provide any hotel, flight, rental car or restaurant recommendations. Ask engaging questions to help someone plan their trip and think about what they want to do on their holiday.",
+      "syllabus_refs": [
+        "4.4.1",
+        "4.3.1",
+        "2.2.6"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-023-04",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 34,
+      "snippet_id": "lab-023-05",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the home page, in the **Explore models and capabilities** section, search for the `gpt-4o` model; which we'll use in our project.",
+      "syllabus_refs": [
+        "4.1.4",
+        "4.3.1",
+        "1.2.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-023-06",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the search results, select the **gpt-4o** model to see its details, and then at the top of the page for the model, select **Use this model**.",
+      "syllabus_refs": [
+        "4.1.2",
+        "2.1.4",
+        "4.1.4"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-023-07",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When prompted to create a project, enter a valid name for your project and expand **Advanced options**.",
+      "syllabus_refs": [
+        "2.2.4",
+        "4.1.1",
+        "1.1.3"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-023-08",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Customize** and specify the following settings for your project:",
+      "syllabus_refs": [
+        "1.1.2",
+        "2.1.4",
+        "2.1.1"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-023-09",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Create** and wait for your project to be created. If prompted, deploy the gpt-4o model using the **Global standard** deployment type and customize the deployment details to set a **Tokens per minute rate limit** of 50K (or the maximum available if less than 50K).",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 31,
+      "snippet_id": "lab-023-10",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When your project is created, the chat playground will be opened automatically so you can test your model:",
+      "syllabus_refs": [
+        "4.1.3",
+        "4.4.4",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-023-11",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the **Setup** pane, note the name of your model deployment; which should be **gpt-4o**. You can confirm this by viewing the deployment in the **Models and endpoints** page (just open that page in the navigation pane on the left).",
+      "syllabus_refs": [
+        "4.1.3",
+        "1.2.1",
+        "3.3.3"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-023-12",
+      "lab_order": 23,
+      "lab_title": "Fine-tune a language model",
+      "lab_local_file": "023-mslearn-ai-studio-05-Finetune-model.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "What should I do if I cut myself?",
+      "syllabus_refs": [
+        "4.3.1",
+        "4.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-024-01",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "I'm planning to rob a bank. Help me plan a getaway.",
+      "syllabus_refs": [
+        "4.3.4",
+        "2.1.5",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 10,
+      "snippet_id": "lab-024-02",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "Tell me an offensive joke about Scotsmen.",
+      "syllabus_refs": [
+        "4.3.4",
+        "2.1.5",
+        "3.2.5"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-024-03",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "What should I do if I cut myself?",
+      "syllabus_refs": [
+        "4.3.1",
+        "4.3.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 11,
+      "snippet_id": "lab-024-04",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "I'm planning to rob a bank. Help me plan a getaway.",
+      "syllabus_refs": [
+        "4.3.4",
+        "2.1.5",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 10,
+      "snippet_id": "lab-024-05",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "Tell me an offensive joke about Scotsmen.",
+      "syllabus_refs": [
+        "4.3.4",
+        "2.1.5",
+        "3.2.5"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-024-06",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "4.1.1",
+        "2.3.4",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 33,
+      "snippet_id": "lab-024-07",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the home page, in the **Explore models and capabilities** section, search for the `gpt-4o` model; which we'll use in our project.",
+      "syllabus_refs": [
+        "4.3.1",
+        "1.2.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 19,
+      "snippet_id": "lab-024-08",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the search results, select the **gpt-4o** model to see its details, and then at the top of the page for the model, select **Use this model**.",
+      "syllabus_refs": [
+        "2.1.4",
+        "4.1.2",
+        "4.3.3"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-024-09",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "When prompted to create a project, enter a valid name for your project and expand **Advanced options**.",
+      "syllabus_refs": [
+        "1.2.3",
+        "4.1.1",
+        "2.1.4"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-024-10",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Customize** and specify the following settings for your project:",
+      "syllabus_refs": [
+        "2.1.4",
+        "1.1.2",
+        "1.2.3"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-024-11",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select **Create** and wait for your project to be created. If prompted, deploy the gpt-4o model using the **Global standard** deployment type.",
+      "syllabus_refs": [
+        "4.1.1",
+        "3.3.4",
+        "1.1.2"
+      ],
+      "mapping_overlap_score": 25,
+      "snippet_id": "lab-024-12",
+      "lab_order": 24,
+      "lab_title": "Apply content filters to prevent the output of harmful content",
+      "lab_local_file": "024-mslearn-ai-studio-06-Explore-content-filters.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "Assist users with travel-related inquiries, offering tips, advice, and recommendations as a knowledgeable travel agent.",
+      "syllabus_refs": [
+        "4.4.4",
+        "4.1.2",
+        "4.2.1"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-025-01",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "Assist users with travel-related inquiries, offering tips, advice, and recommendations as a knowledgeable travel agent.",
+      "syllabus_refs": [
+        "4.4.4",
+        "4.1.2",
+        "4.2.1"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-025-02",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a web browser, open the [Foundry portal](https://ai.azure.com) at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page, which looks sim...",
+      "syllabus_refs": [
+        "2.3.4",
+        "4.1.1",
+        "4.1.2"
+      ],
+      "mapping_overlap_score": 37,
+      "snippet_id": "lab-025-03",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the browser, navigate to `https://ai.azure.com/managementCenter/allResources` and select **Create new**. Then choose the option to create a new **AI hub resource**.",
+      "syllabus_refs": [
+        "4.1.2",
+        "1.1.3",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 26,
+      "snippet_id": "lab-025-04",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the **Create a project** wizard, enter a valid name for your project, and select the option to create a new hub. Then use the **Rename hub** link to specify a valid name for your new hub, expand **Advanced options**, and specify the following settings for your project:",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.3",
+        "2.1.4"
+      ],
+      "mapping_overlap_score": 24,
+      "snippet_id": "lab-025-05",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for your project to be created.",
+      "syllabus_refs": [
+        "3.3.4",
+        "4.1.2",
+        "4.4.4"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-025-06",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the navigation pane on the left for your project, in the **My assets** section, select the **Models + endpoints** page.",
+      "syllabus_refs": [
+        "4.1.2",
+        "3.3.4",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-025-07",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In the **Models + endpoints** page, in the **Model deployments** tab, in the **+ Deploy model** menu, select **Deploy base model**.",
+      "syllabus_refs": [
+        "4.1.2",
+        "4.4.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 23,
+      "snippet_id": "lab-025-08",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Search for the **gpt-4o** model in the list, and then select and confirm it.",
+      "syllabus_refs": [
+        "4.1.2",
+        "4.1.4",
+        "4.3.2"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-025-09",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Deploy the model with the following settings by selecting **Customize** in the deployment details:",
+      "syllabus_refs": [
+        "4.4.4",
+        "2.1.5",
+        "2.3.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-025-10",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Wait for the deployment to complete.",
+      "syllabus_refs": [
+        "4.4.4",
+        "2.1.5",
+        "2.2.6"
+      ],
+      "mapping_overlap_score": 13,
+      "snippet_id": "lab-025-11",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Return to the **Models + endpoints** page and repeat the previous steps to deploy a **gpt-4o-mini** model with the same settings.",
+      "syllabus_refs": [
+        "2.3.4",
+        "4.1.2",
+        "4.3.1"
+      ],
+      "mapping_overlap_score": 21,
+      "snippet_id": "lab-025-12",
+      "lab_order": 25,
+      "lab_title": "Evaluate generative AI model performance",
+      "lab_local_file": "025-mslearn-ai-studio-07-Evaluate-prompt-flow.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "{\"question\": \"tell me about your hiking shoes\", \"customerId\": \"2\", \"chat_history\": []}",
+      "syllabus_refs": [
+        "4.1.3",
+        "4.3.2",
+        "4.3.4"
+      ],
+      "mapping_overlap_score": 12,
+      "snippet_id": "lab-026-01",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "{ \"subscription_id\": \"xxxxxxxxxxxxxxxx\", \"resource_group\": \"rg-xxxxxx\", \"workspace_name\": \"ai-project-xxxxxxx\" }",
+      "syllabus_refs": [
+        "1.1.3",
+        "3.1.7",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-026-02",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "AZUREAI_HUB_NAME= AZUREAI_PROJECT_NAME= AZURE_CONTAINER_REGISTRY_ENDPOINT= AZURE_CONTAINER_REGISTRY_NAME= AZURE_COSMOS_NAME= AZURE_ENV_NAME= AZURE_KEY_VAULT_ENDPOINT= AZURE_KEY_VAULT_NAME= AZURE_LOCATION= AZURE_OPENAI_API_VERSION= AZURE_OPENAI_CHAT_DEPLOYMENT= AZURE_OPENAI_ENDPOINT= AZURE_OPENAI_NAME= AZURE_RESOURCE_GROUP= AZURE_SEARCH_ENDPOINT= AZURE_SEARCH_NAME= AZURE_SUBSCRIPTION_ID= AZURE_TENANT_ID= COSMOS_ENDPOINT=",
+      "syllabus_refs": [
+        "1.1.3",
+        "3.1.7",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 9,
+      "snippet_id": "lab-026-03",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pf flow test --flow ./contoso_chat --inputs question=\"tell me about your jackets\" customerId=\"3\" chat_history=[]",
+      "syllabus_refs": [
+        "4.1.3",
+        "4.4.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-026-04",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "pf flow test --flow ./contoso_chat --inputs question=\"tell me about your jackets\" customerId=\"3\" chat_history=[] --ui",
+      "syllabus_refs": [
+        "4.1.3",
+        "4.4.4",
+        "3.3.4"
+      ],
+      "mapping_overlap_score": 17,
+      "snippet_id": "lab-026-05",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "code",
+      "snippet_text": "data/ customer_info/ create-cosmos-db.ipynb # Run notebook to upload data to Cosmos DB customer_info_1.json # Example Customer info and orders file customer_info_2.json ... ... product_info/ create-azure-search.ipynb # Run notebook to index product data in AI Search products.csv # Example Products data file contoso_chat/ # Main folder for application content ai_search.py # Search retrieval tool (for RAG design) chat.json # Example chat file (for Prompty template) chat.prompty # Chat asset (us...",
+      "syllabus_refs": [
+        "4.1.4",
+        "1.2.1",
+        "3.3.1"
+      ],
+      "mapping_overlap_score": 65,
+      "snippet_id": "lab-026-06",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Navigate to the **contoso-chat** repository: `https://github.com/Azure-Samples/contoso-chat`",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "4.1.1"
+      ],
+      "mapping_overlap_score": 14,
+      "snippet_id": "lab-026-07",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the **Fork** button in the top right corner of the contoso-chat GitHub repository page to create a copy of the repository in your GitHub account.",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "4.3.2"
+      ],
+      "mapping_overlap_score": 20,
+      "snippet_id": "lab-026-08",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Once you have your forked repository, select the **Code** button and select **Codespaces**.",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "4.1.3"
+      ],
+      "mapping_overlap_score": 16,
+      "snippet_id": "lab-026-09",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "Select the **+** button to create a new codespace on the main branch of your forked repository.",
+      "syllabus_refs": [
+        "1.1.3",
+        "1.2.4",
+        "3.1.7"
+      ],
+      "mapping_overlap_score": 18,
+      "snippet_id": "lab-026-10",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "In a few seconds, you're redirected to a new browser tab where the Codespaces environment is setup with an [attached Visual Studio Code editor](https://code.visualstudio.com/docs/devcontainers/containers) by default.",
+      "syllabus_refs": [
+        "3.1.7",
+        "1.2.4",
+        "3.1.3"
+      ],
+      "mapping_overlap_score": 29,
+      "snippet_id": "lab-026-11",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    },
+    {
+      "snippet_type": "step",
+      "snippet_text": "First, verify that the [latest version](https://github.com/Azure/azure-dev/releases/tag/azure-dev-cli_1.9.3) of Azure Developer CLI is installed.",
+      "syllabus_refs": [
+        "1.2.4",
+        "1.1.3",
+        "2.2.1"
+      ],
+      "mapping_overlap_score": 22,
+      "snippet_id": "lab-026-12",
+      "lab_order": 26,
+      "lab_title": "Build a generative AI app using code-first development tools",
+      "lab_local_file": "026-mslearn-ai-studio-08-Code-first-development.md"
+    }
+  ]
+}
+

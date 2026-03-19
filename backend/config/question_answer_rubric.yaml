@@ -1,0 +1,78 @@
+version: 1
+name: question_answer_quality_rubric
+
+scope:
+  source_fields:
+    - stem_text
+    - selection_instruction
+    - option_map
+    - correct_answers
+    - rationale_text
+    - subsection_refs
+  applies_to_question_types:
+    - SingleSelect
+    - MultiSelect
+    - YesNo
+    - DragDropReorder
+    - DragDropMatching
+    - HotspotCodeCompletion
+
+scoring:
+  max_total: 40
+  pass_threshold: 32
+  dimensions:
+    stem_context_and_constraints:
+      weight: 5
+      description: Stem includes realistic scenario context and at least two operational constraints.
+    option_quality_and_parallelism:
+      weight: 5
+      description: Options are plausible, same-family, and parallel enough to avoid trivial elimination.
+    key_and_option_alignment:
+      weight: 5
+      description: Correct key aligns with option text and selection instruction/cardinality.
+    why_correct_depth:
+      weight: 7
+      description: Why Correct teaches causal reasoning, not restatement.
+    why_others_wrong_coverage:
+      weight: 7
+      description: Why Others Are Wrong analyzes each non-key option for option-based items.
+    concept_anchor_instructional_value:
+      weight: 6
+      description: Concept Anchor gives transferable rule/checklist for future questions.
+    clarity_precision_and_auditability:
+      weight: 5
+      description: Language is precise, contradiction-free, and operationally testable.
+
+hard_fail:
+  codes:
+    - MISSING_RATIONALE_SECTION
+    - KEY_CARDINALITY_MISMATCH
+    - CORRECT_OPTION_MENTIONED_AS_WRONG
+    - NONEXISTENT_OPTION_LABEL_REFERENCED
+  reason_text:
+    MISSING_RATIONALE_SECTION: "Required rationale section is missing."
+    KEY_CARDINALITY_MISMATCH: "Correct answers do not match the instruction/cardinality."
+    CORRECT_OPTION_MENTIONED_AS_WRONG: "A correct label is described as incorrect in Why Others Are Wrong."
+    NONEXISTENT_OPTION_LABEL_REFERENCED: "Rationale references labels not present in the option set."
+
+warnings:
+  - THIN_WHY_CORRECT
+  - THIN_WHY_OTHERS_WRONG
+  - THIN_CONCEPT_ANCHOR
+  - GENERIC_EXPLANATION_PHRASES
+
+heuristics:
+  min_paragraphs_why_correct: 2
+  min_words_why_correct: 120
+  min_words_why_others_wrong: 100
+  min_words_concept_anchor: 40
+  require_label_specific_wrong_option_analysis: true
+  require_all_non_key_labels_covered_for_option_based_items: true
+  disallowed_generic_phrases:
+    - "does not satisfy constraints"
+    - "is not correct"
+    - "not applicable"
+    - "conflicts with requirements"
+  contradiction_checks:
+    mention_correct_label_in_why_others: true
+

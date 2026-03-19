@@ -1,0 +1,93 @@
+question_id,question_type,selection_instruction,correct_answers,correct_count,subsection_refs,rationale_text,rationale_links
+Q1,SingleSelect,Select one answer.,A,1,2.1.1|2.1.4,"Correct Answer: A
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option A is key because forecasting task with time column and horizon aligned to prediction window. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option B: Classification task with random split and accuracy metric. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option C: NLP task with prompt flow and chat model. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: Computer vision task with image augmentation. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q2,SingleSelect,Select one answer.,B,1,2.1.1,"Correct Answer: B
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.1.1.",[]
+Q3,SingleSelect,Select one answer.,C,1,2.1.4,"Correct Answer: C
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.1.4.",[]
+Q4,SingleSelect,Select one answer.,D,1,2.1.5,"Correct Answer: D
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.1.5.",[]
+Q5,YesNo,Select one answer.,No,1,2.1.5,Correct Answer: No | Why Correct: Leaderboard rank alone does not enforce responsible-AI subgroup gates or controlled exception governance. | Why Others Are Wrong: A Yes answer incorrectly treats aggregate rank as sufficient release control for fairness-sensitive promotion. | Concept Anchor: Multi-gate release criteria for responsible AI.,[]
+Q6,SingleSelect,Select one answer.,A,1,2.2.5,"Correct Answer: A
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.2.5.",[]
+Q7,SingleSelect,Select one answer.,B,1,2.2.5|2.3.3,"Correct Answer: B
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.2.5|2.3.3.",[]
+Q8,SingleSelect,Select one answer.,C,1,2.2.4,"Correct Answer: C
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.2.4.",[]
+Q9,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,2.2.4,"Correct Answer: A-1;B-2;C-3
+Why Correct: The keyed response is consistent with the expected DragDropMatching decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.2.4.",[]
+Q10,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,2.3.1|2.3.2|2.3.3|2.3.4,"Correct Answer: A>B>C>D>E
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+The accepted response aligns with Select a sampling method | Define the search space | Define the primary metric | Define early termination options because it keeps the run behavior deterministic and auditable for the exact scenario in the stem (Arrange the sweep configuration workflow in the best order. Assume production controls require validation gates, observability, and rollback readiness at each step.). It also enables consistent reconstruction of what was executed, which is essential when teams must explain outcomes to reviewers or troubleshoot regressions.
+
+Why Others Are Wrong:
+Alternative patterns were excluded because they increase ambiguity in how the run is executed or validated. Even if they can produce an output, they weaken reproducibility guarantees and make post-incident analysis slower because critical execution evidence is fragmented or incomplete.
+
+Concept Anchor:
+Use this checklist for Select a sampling method | Define the search space | Define the primary metric | Define early termination options: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q11,SingleSelect,Select one answer.,D,1,2.3.1,Correct Answer: D | Why Correct: Random sampling provides broad first-pass exploration in large mixed spaces under limited budgets. | Why Others Are Wrong: Grid or manual/deterministic strategies reduce coverage efficiency in early sweeps. | Concept Anchor: Budget-aware hyperparameter exploration.,[]
+Q12,SingleSelect,Select one answer.,A,1,2.3.2,"Correct Answer: A
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.3.2.",[]
+Q13,SingleSelect,Select one answer.,B,1,2.3.3,"Correct Answer: B
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.3.3.",[]
+Q14,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=B,1,2.3.4,"Correct Answer: ___1___=B
+Why Correct: The keyed response is consistent with the expected HotspotCodeCompletion decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.3.4.",[]
+Q15,MultiSelect,Select two answers.,C;D,2,2.3.4,"Correct Answer: C;D
+Why Correct: The keyed response is consistent with the expected MultiSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.3.4. Governance note: selected approach supports reproducibility and reviewable change control.",[]
+Q16,SingleSelect,Select one answer.,C,1,2.2.4,"Correct Answer: C
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.2.4.",[]
+Q17,MultiSelect,Select all that apply.,A;B;C,3,2.2.5,"Correct Answer: A;B;C
+Why Correct: The keyed response is consistent with the expected MultiSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.2.5.",[]
+Q18,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=B,2,2.3.2|2.3.3,"Correct Answer: ___1___=A;___2___=B | Why Correct: Sweep-ready hyperparameters require numeric search expressions, not infrastructure strings. | Why Others Are Wrong: Non-numeric resource identifiers are invalid for these hyperparameter slots. | Concept Anchor: Search-space specification for hyperparameter tuning.",[]
+Q19,SingleSelect,Select one answer.,D,1,2.1.4,"Correct Answer: D
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.1.4.",[]
+Q20,SingleSelect,Select one answer.,A,1,2.1.1|2.1.5,"Correct Answer: A
+Why Correct: The keyed response is consistent with the expected SingleSelect decision logic for the scoped objective.
+Why Others Are Wrong: Alternatives conflict with the constraints, required cardinality, or mapping/order semantics in the prompt.
+Concept Anchor: 2.1.1|2.1.5.",[]

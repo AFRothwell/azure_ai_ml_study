@@ -1,0 +1,16 @@
+{
+  "schema_version": "content_patch_v1",
+  "patch_id": "patch_q13_answer_details_v1",
+  "author": "android_user",
+  "created_utc": "2026-03-14T10:50:00Z",
+  "changes": [
+    {
+      "entity": "question",
+      "operation": "replace_answer_details",
+      "id": "batch_20260223_06::Q13",
+      "payload": {
+        "rationale_text": "Correct Answer: A, B, C\n\nWhy Correct: ...\n\nWhy Others Are Wrong: ...\n\nConcept Anchor: ..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+question_id,question_type,selection_instruction,correct_answers,correct_count,subsection_refs,rationale_text,rationale_links
+Q1,MultiSelect,Select all that apply.,B;C;D,3,1.1.1,"Correct Answer: B C D | Why Correct: Stable label encoding, schema validation, and target null handling are required preparation controls. | Why Others Are Wrong: C removes numeric meaning and harms model readiness. | Concept Anchor: Tabular data readiness for supervised ML.",[]
+Q2,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=B,2,1.1.2,Correct Answer: ___1___=A ___2___=B | Why Correct: Interactive development maps to compute instance; scalable scheduled training maps to autoscaling cluster. | Why Others Are Wrong: B choices do not represent correct compute roles. | Concept Anchor: Workload-specific compute design.,[]
+Q3,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,1.2.2,"Correct Answer: A-1 B-2 C-3 | Why Correct: Managed identity is governed, embedded keys are risky, and manual SAS refresh is brittle. | Why Others Are Wrong: Incorrect mapping misstates security and operational characteristics. | Concept Anchor: Datastore authentication governance.",[]
+Q4,YesNo,Select one answer.,Yes,1,1.2.4,Correct Answer: Yes | Why Correct: PR controls plus commit SHA metadata provide direct code-to-model traceability. | Why Others Are Wrong: No ignores explicit lineage mechanisms in the proposal. | Concept Anchor: Git-based model lineage.,[]
+Q5,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,1.1.1|1.2.2,Correct Answer: A>B>C>D>E | Why Correct: Secure access and ingestion precede normalization/validation before training execution. | Why Others Are Wrong: Other orders break prerequisites or data quality gates. | Concept Anchor: Data onboarding execution order.,[]
+Q6,MultiSelect,Select two answers.,A;B,2,1.1.2,"Correct Answer: A;B | Why Correct: Autoscaling clusters fit scheduled retraining bursts, and compute instances fit interactive exploration workflows. | Why Others Are Wrong: Single fixed VMs reduce elasticity, and serving endpoints are not primary training runtimes. | Concept Anchor: Workload-aligned compute architecture.",[]
+Q7,DragDropMatching,Match each concept with its description.,A-2;B-1;C-3;D-4;E-5,5,1.2.1,"Correct Answer: A-2;B-1;C-3;D-4;E-5
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+The accepted response aligns with Create and manage a workspace because it keeps the run behavior deterministic and auditable for the exact scenario in the stem (An enterprise Azure ML workspace needs governed experimentation, secure secret handling, least-privilege resource access, and clear authorization for who can submit jobs or manage compute and endpoint assets. Match each workspace element with its role.). It also enables consistent reconstruction of what was executed, which is essential when teams must explain outcomes to reviewers or troubleshoot regressions.
+
+Why Others Are Wrong:
+Alternative patterns were excluded because they increase ambiguity in how the run is executed or validated. Even if they can produce an output, they weaken reproducibility guarantees and make post-incident analysis slower because critical execution evidence is fragmented or incomplete.
+
+Concept Anchor:
+Use this checklist for Create and manage a workspace: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q8,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=A;___3___=B,3,1.2.3,Correct Answer: ___1___=A ___2___=A ___3___=B | Why Correct: AmlCompute supports autoscale behavior with min 0 for idle cost control and higher max instances for burst capacity. | Why Others Are Wrong: Compute instances are single-node dev targets and min=1 enforces idle spend. | Concept Anchor: Azure ML compute cluster autoscale configuration.,[]
+Q9,MultiSelect,Select two answers.,C;D,2,2.1.1|2.1.4,Correct Answer: C D | Why Correct: Imbalanced churn uses classification with imbalance-aware metrics. | Why Others Are Wrong: Regression objective and no validation are unsuitable. | Concept Anchor: AutoML task/metric correctness.,[]
+Q10,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,2.2.4,"Correct Answer: A-1 B-2 C-3 | Why Correct: Retrieval specs define logic, point-in-time prevents leakage, offline set is training-ready output. | Why Others Are Wrong: Swapped mappings break temporal and semantic correctness. | Concept Anchor: Feature store retrieval semantics.",[]
+Q11,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,2.3.1|2.3.2|2.3.3|2.3.4,"Correct Answer: A>B>C>D>E | Why Correct: Objective alignment should precede bounded search design, then sampling/pruning policy, resource limits, and final trial selection review. | Why Others Are Wrong: Alternative orders risk optimizing the wrong objective or applying budget controls before valid search strategy definition. | Concept Anchor: Defensible sweep configuration workflow.",[]
+Q12,YesNo,Select one answer.,No,1,2.1.5,Correct Answer: No | Why Correct: Aggregate-only gating can hide subgroup degradation and fails the stated pre-promotion fairness control requirement. | Why Others Are Wrong: A Yes response ignores the explicit need to block releases before deployment when subgroup performance is unacceptable. | Concept Anchor: Responsible AI gating before promotion.,[]
+Q13,MultiSelect,Select all that apply.,A;B;C,3,3.1.3|3.1.6,"Correct Answer: A, B, C
+
+Why Correct: **A, B, and C work together** because they lock down the three things that usually break reproducibility in production ML: dependency resolution, runtime environment identity, and change traceability.
+
+- **Option A:** Pinning package versions and validating them before promotion prevents dependency drift between runs. That matters because even small transitive package changes can alter behavior, metrics, or latency in ways that are hard to diagnose later.
+- **Option B:** Using immutable, versioned environment artifacts preserves rollback safety. During a rollback drill, the goal is not to rebuild something similar. The goal is to redeploy the exact known-good runtime.
+- **Option C:** Storing environment definitions in source control and linking runs to commit SHA plus run ID closes the auditability gap. It gives reviewers a defensible line from deployment outcome back to code, environment intent, and submission evidence.
+
+Together, these controls satisfy CI/CD promotion requirements, improve incident investigation quality, and reduce operational risk without depending on ad hoc operator memory.
+
+Why Others Are Wrong: **Option D is attractive operationally, but it weakens the exact controls this question is testing.**
+
+- **Option D:** Manual dependency installation on each run introduces mutable state and human variability. Two runs can end up with different dependency graphs even when the code and data are unchanged.
+- It also undermines audit confidence, because investigators cannot reliably prove which runtime state generated a specific artifact if the environment was changed informally at execution time.
+- Fast patching is still possible, but the safe way to do it is through controlled rebuilds of versioned, reviewable environment artifacts rather than per-run manual mutation.
+
+Concept Anchor: Use this production reproducibility checklist:
+
+- **Pin dependencies** so package resolution is deterministic.
+- **Use immutable environment versions** so rollback means exact rollback.
+- **Store environment definitions in source control** so changes are reviewable.
+- **Link runs to commits and run IDs** so audits and incident reviews can reconstruct what happened.
+
+If one of those controls is missing, reproducibility and rollback confidence both degrade quickly.",[]
+Q14,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=B,2,3.1.5,Correct Answer: ___1___=A ___2___=B | Why Correct: Input placeholders must reference declared `${{inputs.*}}` fields. | Why Others Are Wrong: Output/unrelated placeholders do not bind command parameters correctly. | Concept Anchor: Job parameter wiring.,[]
+Q15,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,3.2.2|3.2.3,"Correct Answer: A>B>C>D>E | Why Correct: Interface design precedes graph composition, binding, execution, and artifact registration. | Why Others Are Wrong: Other orders skip contract-first pipeline design. | Concept Anchor: Pipeline composition lifecycle.",[]
+Q16,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,3.3.1,Correct Answer: A-1 B-2 C-3 | Why Correct: Signature governs inputs/outputs and supports release-time interface verification. | Why Others Are Wrong: Incorrect pairs dilute contract enforcement meaning. | Concept Anchor: MLmodel signature assurance.,[]
+Q17,MultiSelect,Select all that apply.,A;B;D,3,4.3.1,"Correct Answer: A B D | Why Correct: Cleaning, chunking with metadata, and embeddings are foundational RAG preparation steps. | Why Others Are Wrong: Removing source identifiers harms provenance and citation quality. | Concept Anchor: RAG preparation essentials.",[]
+Q18,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A,1,4.3.3,Correct Answer: ___1___=A | Why Correct: Metadata filters require fields marked filterable in index schema. | Why Others Are Wrong: HiddenOnly does not provide filter query capability. | Concept Anchor: Azure AI Search field capabilities.,[]
+Q19,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,4.1.2,"Correct Answer: A-1 B-2 C-3 | Why Correct: Benchmarks indicate fit, safety evidence indicates risk, and cost/latency indicate feasibility. | Why Others Are Wrong: Misaligned criteria weaken model selection rigor. | Concept Anchor: Multi-factor model evaluation.",[]
+Q20,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,4.2.2|4.2.5,"Correct Answer: A>B>C>D>E | Why Correct: Define candidates, control variables, evaluate via traces, decide, then deploy/monitor. | Why Others Are Wrong: Other sequences introduce confounds or skip safeguards. | Concept Anchor: Prompt-variant rollout discipline.",[]

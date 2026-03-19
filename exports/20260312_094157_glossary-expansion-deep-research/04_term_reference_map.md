@@ -1,0 +1,173 @@
+# Term Reference Map
+
+- **Accuracy**: 2.1.1, 2.1.3, 2.3.3
+- **Adaptation cost**: 4.1.4
+- **Algorithm constraints**: 2.1.4
+- **ANN index**: 4.3.2
+- **Artifact**: 2.2.5, 3.1.4, 3.3.1
+- **Artifact path**: 3.2.3
+- **AUC (ROC-AUC)**: 2.3.3
+- **Automated ML (AutoML)**: 1.1.3, 2.1.1, 2.1.5
+- **Autoscale**: 1.1.2, 1.2.3
+- **Bandit policy**: 2.3.4
+- **Base model**: 4.4.2
+- **Bottleneck node**: 4.2.5
+- **Branch policy**: 1.2.4
+- **Cache reuse**: 3.2.5
+- **Child job**: 3.2.5
+- **Chunking**: 4.3.1
+- **Cohort analysis**: 2.2.6, 3.3.4
+- **Command job**: 3.1.6
+- **Commit SHA**: 1.2.4
+- **Component versioning**: 3.2.1
+- **Compute cluster (AmlCompute)**: 1.1.2, 1.2.3, 3.1.2
+- **Compute instance**: 1.1.2, 1.2.3, 2.2.1
+- **Compute specification**: 1.1.2, 3.1.2
+- **Confusion matrix**: 2.1.5, 2.2.6
+- **Content filter**: 4.1.3, 4.4.4
+- **Content filter outcomes**: 4.1.3
+- **Controlled comparison**: 4.2.2
+- **Counterfactual insight**: 2.2.6, 3.3.4
+- **Credential-based auth**: 1.2.2
+- **Cross-validation**: 2.1.4, 2.2.6
+- **Curated environment**: 3.1.3
+- **Data asset**: 1.1.1, 1.2.2, 3.1.1
+- **Data leakage**: 2.2.4, 4.4.1
+- **Data preprocessing**: 1.1.1, 2.1.4, 2.2.2
+- **Data profiling**: 2.2.2
+- **Dataset split**: 1.1.1, 2.1.5, 2.2.6
+- **Datastore**: 1.2.2, 3.1.1
+- **Default value**: 3.1.5
+- **Dependency edge**: 3.2.2
+- **Dependency pinning**: 3.1.3
+- **Deployment readiness**: 4.4.4
+- **Deployment SKU/type**: 4.1.1
+- **Disparity**: 3.3.4
+- **Distributed config**: 3.1.2
+- **Distributed training**: 1.1.2, 3.1.2
+- **Distribution type**: 2.3.2
+- **Driver log**: 3.1.7
+- **Early termination policy**: 2.3.4
+- **Embedding**: 4.3.1, 4.3.3
+- **Ensemble model**: 2.1.1, 2.1.4
+- **Ensembling**: 2.1.4
+- **Environment**: 3.1.3
+- **Environment build log**: 3.1.7
+- **Environment isolation**: 2.2.1, 3.1.3
+- **Error analysis**: 2.1.5, 3.3.4
+- **Evaluation interval**: 2.3.4
+- **Evaluation rubric**: 4.2.1
+- **Execution trace**: 4.2.5
+- **Explainability**: 2.1.5, 2.2.6, 3.3.4
+- **Exploration vs exploitation**: 2.3.1
+- **External validity**: 4.1.2
+- **F1 score**: 2.1.3, 2.3.3
+- **F1/accuracy**: 2.3.3
+- **Fairness**: 2.1.5, 2.2.6, 3.3.4
+- **Feature engineering**: 1.1.1, 2.2.2, 2.2.4
+- **Feature importance**: 2.1.5, 3.3.4
+- **Feature lineage**: 3.3.2
+- **Feature retrieval spec**: 3.3.2
+- **Feature store**: 2.2.4, 3.3.2
+- **Featurization**: 2.1.4
+- **Fine-tune eligibility**: 4.4.2
+- **Fine-tuning**: 4.1.4, 4.4.1, 4.4.4
+- **Git traceability**: 1.2.4
+- **Goal direction**: 2.3.3
+- **Groundedness**: 4.3.4
+- **Grounding**: 4.1.4, 4.3.4
+- **Hybrid search**: 4.3.3
+- **Hyperparameter prior**: 2.3.2
+- **Hyperparameter tuning**: 2.3.1, 2.3.4
+- **Identity-based auth**: 1.2.2
+- **Idle shutdown**: 1.2.3
+- **Image build cache**: 3.1.3
+- **Input binding**: 3.1.1, 3.1.5
+- **Input schema**: 3.3.1
+- **Instance count**: 3.1.2
+- **Interface contract**: 3.2.1
+- **Job lifecycle**: 3.1.6, 3.1.7
+- **Job parameter**: 3.1.5
+- **Kernel selection**: 2.2.1
+- **Lazy evaluation**: 2.2.3
+- **Learning rate**: 4.4.3
+- **LIME explanation**: 3.3.4
+- **MAE**: 2.3.3
+- **mAP**: 2.1.2
+- **mAP/accuracy**: 2.1.2
+- **MAPE (and sMAPE)**: 2.3.3
+- **Median stopping**: 2.3.4
+- **Metric alignment**: 2.3.3
+- **Missing-value handling**: 1.1.1, 2.2.2
+- **MLflow run**: 2.2.5, 3.1.4
+- **MLmodel file**: 3.3.1
+- **MLTable**: 1.1.1, 2.1.3, 3.2.3
+- **Model capacity**: 4.4.2
+- **Model registry**: 2.1.5, 3.3.3
+- **Model signature**: 3.3.1
+- **Model version**: 3.3.3
+- **MSE**: 2.3.3
+- **Nested run**: 3.1.4
+- **Node orchestration**: 4.2.4
+- **Output contract**: 3.2.3
+- **Output schema**: 3.3.1
+- **Overfitting**: 4.4.3, 4.4.4
+- **Override**: 3.1.5
+- **Parameterized rerun**: 3.2.4
+- **Partitioning**: 2.2.3
+- **Pipeline**: 3.2.2
+- **Pipeline caching**: 3.2.2, 3.2.5
+- **Pipeline component**: 3.2.1
+- **Pipeline parameter**: 3.2.2
+- **Placeholder variable**: 4.2.3
+- **Point-in-time join**: 2.2.4
+- **Precision**: 2.3.3, 2.2.6
+- **Primary metric**: 2.1.1, 2.3.3
+- **Private endpoint/VNet**: 1.2.1
+- **Promotion**: 3.3.3
+- **Prompt contract**: 4.2.3
+- **Prompt engineering**: 4.1.4, 4.2.1
+- **Prompt flow**: 4.2.4, 4.2.5
+- **Prompt intent**: 4.2.1
+- **Prompt template**: 4.2.3
+- **Prompt variant**: 4.2.2
+- **RAG (Retrieval-Augmented Generation)**: 4.1.4, 4.3.1, 4.3.4
+- **RBAC**: 1.2.1
+- **Recall**: 2.3.3, 2.2.6
+- **Recurrence trigger**: 3.2.4
+- **Regression risk**: 4.4.4
+- **Reproducibility**: 1.1.3, 3.1.3
+- **Residual plot**: 2.1.5, 2.2.6
+- **Retrieval recall@k**: 4.3.4
+- **RMSE**: 2.1.1, 2.3.3
+- **Run**: 3.1.4, 3.2.5
+- **R²**: 2.3.3
+- **Sampling method**: 2.3.1
+- **Search space**: 2.3.2
+- **Searchable/filterable fields**: 4.3.3
+- **Semi-structured data**: 1.1.1
+- **SHAP value**: 2.1.5, 3.3.4
+- **Similarity metric**: 4.3.2
+- **Slack factor**: 2.3.4
+- **Source snapshot**: 3.1.6
+- **Spot node**: 1.1.2
+- **Step metric**: 3.1.4, 2.3.4
+- **Structured data**: 1.1.1
+- **Temperature/top_p**: 4.1.3
+- **Throughput quota**: 4.1.1
+- **Tokenization**: 2.1.3, 4.3.1
+- **Tool node**: 4.2.4
+- **Traceability**: 1.2.4, 3.3.3
+- **Tracing**: 4.2.5
+- **Trade-off analysis**: 4.1.2, 4.1.4
+- **Train/serve consistency**: 2.2.4, 3.3.2
+- **Train/validation split**: 4.4.1, 4.4.3
+- **Transfer learning**: 2.1.2, 4.4.2
+- **Trial budget**: 2.3.1
+- **Unstructured data**: 1.1.1, 2.1.2, 2.1.3
+- **Validation loss trend**: 4.4.3
+- **Validation strategy**: 2.1.4, 2.2.6
+- **Variant ID**: 4.2.2
+- **Vector search**: 4.3.2, 4.3.3
+- **VM SKU**: 1.1.2, 1.2.3
+- **Workspace**: 1.2.1

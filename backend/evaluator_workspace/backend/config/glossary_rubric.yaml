@@ -1,0 +1,76 @@
+version: 1
+name: glossary_quality_rubric
+
+scope:
+  source_file: data/glossary/glossary.md
+  reference_file: data/glossary/term_refs.json
+  target_usage: relevant_concepts_panel
+
+entry_structure:
+  required_hierarchy:
+    - "### <Term>"
+    - "Shorthand heading (## Shorthand or **Shorthand**)"
+    - "Longhand heading (## Longhand or **Longhand**)"
+
+scoring:
+  max_total: 30
+  pass_threshold: 24
+  dimensions:
+    shorthand_recall_trigger:
+      weight: 5
+      description: Short form gives fast recall (what it is + why it matters).
+    longhand_conceptual_depth:
+      weight: 7
+      description: Long form explains mechanism, tradeoffs, and boundaries.
+    operational_example_quality:
+      weight: 6
+      description: Includes at least one concrete Azure AI/ML style example.
+    failure_mode_coverage:
+      weight: 6
+      description: Includes a common pitfall/failure mode and why it causes harm.
+    syllabus_alignment_and_relevance:
+      weight: 6
+      description: Entry content and mapped refs align to the intended subsection domain.
+
+hard_fail:
+  codes:
+    - EMPTY_TERM_ENTRY
+    - DEFINITION_INCORRECT
+    - OFF_SYLLABUS_CLAIMS
+    - CONTRADICTS_CANONICAL_WORKFLOW
+  reason_text:
+    EMPTY_TERM_ENTRY: "Term header exists but no usable content is present."
+    DEFINITION_INCORRECT: "Definition is technically incorrect for Azure AI/ML context."
+    OFF_SYLLABUS_CLAIMS: "Entry introduces out-of-scope claims not aligned to syllabus."
+    CONTRADICTS_CANONICAL_WORKFLOW: "Entry contradicts core workflow/governance behavior."
+
+warnings:
+  - MISSING_SHORTHAND_SECTION
+  - MISSING_LONGHAND_SECTION
+  - MISSING_EXAMPLE
+  - MISSING_FAILURE_MODE
+  - WEAK_SUBSECTION_ALIGNMENT
+
+heuristics:
+  shorthand_word_min: 18
+  shorthand_word_max: 55
+  longhand_word_min: 120
+  require_example_tokens:
+    - "for example"
+    - "example:"
+    - "examples:"
+    - "example files:"
+    - "e.g."
+  require_failure_mode_tokens:
+    - "if "
+    - "without"
+    - "fails"
+    - "break"
+    - "risk"
+    - "can cause"
+    - "if not"
+  require_ref_mapping_in_term_refs_json: true
+  concept_selection_priority:
+    - exact_ref_overlap
+    - same_subtopic_overlap
+    - same_section_fallback

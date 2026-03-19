@@ -1,0 +1,169 @@
+question_id,question_type,selection_instruction,correct_answers,correct_count,subsection_refs,rationale_text,rationale_links
+Q1,SingleSelect,Select one answer.,A,1,1.1.1,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Identify the structure and format for datasets.
+
+Why Others Are Wrong:
+- B: 'Drop all rows that contain null values in any column.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- C: 'Train directly from raw files and let the model infer date formats.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+- D: 'Convert every field to string to avoid schema conflicts.' does not best satisfy the constraints in the stem for Identify the structure and format for datasets.
+
+Concept Anchor: For Identify the structure and format for datasets, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You receive CSV exports from multiple business units with different date formats and missing target labels in some rows. You need a training dataset that is reproducible and safe f).",[]
+Q2,SingleSelect,Select one answer.,B,1,1.1.2,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Determine the compute specifications for machine learning workloads.
+
+Why Others Are Wrong:
+- A: 'Single always-on compute instance for all workloads.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- C: 'Managed online endpoint for both training and development.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+- D: 'One attached AKS cluster dedicated to experimentation.' does not best satisfy the constraints in the stem for Determine the compute specifications for machine learning workloads.
+
+Concept Anchor: For Determine the compute specifications for machine learning workloads, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A team runs unpredictable burst training jobs and wants cost control without manual cluster resize operations. They also need separate interactive compute for notebook debugging. W). Governance note: selected approach supports reproducibility and reviewable change control.",[]
+Q3,SingleSelect,Select one answer.,C,1,1.2.2,"Correct Answer: C
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Create and manage datastores.
+
+Why Others Are Wrong:
+- A: 'Account key stored in environment variables in each script.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- B: 'SAS token hard-coded in pipeline component definitions.' does not best satisfy the constraints in the stem for Create and manage datastores.
+- D: 'Public read container with private naming conventions.' does not best satisfy the constraints in the stem for Create and manage datastores.
+
+Concept Anchor: For Create and manage datastores, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Security policy forbids long-lived secrets in code or YAML files. Jobs must still access Blob storage reliably. Which datastore strategy should you use?).",[]
+Q4,YesNo,Select one answer.,Yes,1,1.2.4,Correct Answer: Yes | Why Correct: Immutable commit lineage with reviewed merge control satisfies reproducibility and audit requirements. | Why Others Are Wrong: A No response ignores explicit provenance controls in the proposed solution. | Concept Anchor: Code lineage governance.,[]
+Q5,SingleSelect,Select one answer.,D,1,2.1.1|2.1.4,"Correct Answer: D
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms.
+
+Why Others Are Wrong:
+- A: 'Classification with random split and accuracy as primary metric.' does not best satisfy the constraints in the stem for Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms.
+- B: 'Regression with no time column and no forecast horizon.' does not best satisfy the constraints in the stem for Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms.
+- C: 'NLP with text featurization on item descriptions only.' does not best satisfy the constraints in the stem for Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms.
+
+Concept Anchor: For Use automated machine learning for tabular data | Select and understand training options, including preprocessing and algorithms, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You must build a tabular demand forecast for the next 14 days from timestamped sales records. Which AutoML configuration is most appropriate?).",[]
+Q6,SingleSelect,Select one answer.,A,1,2.1.5,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Evaluate an automated machine learning run, including responsible AI guidelines.
+
+Why Others Are Wrong:
+- B: 'Deploy because aggregate AUC improved.' does not best satisfy the constraints in the stem for Evaluate an automated machine learning run, including responsible AI guidelines.
+- C: 'Ignore subgroup drift if confidence intervals overlap.' does not best satisfy the constraints in the stem for Evaluate an automated machine learning run, including responsible AI guidelines.
+- D: 'Re-run AutoML with more iterations only.' does not best satisfy the constraints in the stem for Evaluate an automated machine learning run, including responsible AI guidelines.
+
+Concept Anchor: For Evaluate an automated machine learning run, including responsible AI guidelines, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Your best AutoML candidate increases overall AUC, but one protected subgroup shows a large false-negative increase. What should you do before deployment?).",[]
+Q7,SingleSelect,Select one answer.,B,1,2.2.5|2.3.3,Correct Answer: B | Why Correct: Sweep objective names must match logged metric keys exactly for valid trial ranking and selection. | Why Others Are Wrong: The platform does not reliably alias metric names and does not rank by duration. | Concept Anchor: Objective-metric key alignment.,[]
+Q8,DragDropReorder,Drag and drop all options into the correct order.,A>B>C>D>E,5,2.3.1|2.3.2|2.3.3|2.3.4,"Correct Answer: A>B>C>D>E
+
+Why Correct: This answer is consistent with DragDropReorder requirements ('Drag and drop all options into the correct order.') and aligns with the Azure AI/ML concept in Select a sampling method | Define the search space | Define the primary metric | Define early termination options.
+
+Why Others Are Wrong: Alternative mappings/orders/placeholders conflict with the keyed structure for this dragdropreorder item.
+
+Concept Anchor: For Select a sampling method | Define the search space | Define the primary metric | Define early termination options, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Arrange the hyperparameter tuning setup in the best sequence.).",[]
+Q9,DragDropMatching,Match each concept with its description.,A-1;B-2;C-3,3,2.2.4,"Correct Answer: A-1;B-2;C-3
+
+Why Correct: This answer is consistent with DragDropMatching requirements ('Match each concept with its description.') and aligns with the Azure AI/ML concept in Retrieve features from a feature store to train a model.
+
+Why Others Are Wrong: Alternative mappings/orders/placeholders conflict with the keyed structure for this dragdropmatching item.
+
+Concept Anchor: For Retrieve features from a feature store to train a model, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Match each feature-store concept with its function.).",[]
+Q10,SingleSelect,Select one answer.,C,1,3.1.1|3.1.5,"Correct Answer: C
+
+Why Correct:
+This item is governed by an operational decision pattern rather than isolated fact recall. The stem combines multiple constraints, so the right resolution must keep execution behavior stable, preserve traceability, and remain supportable during review. In practice, this means selecting choices that directly reduce drift and ambiguity while keeping the workflow observable end to end.
+
+Option C is key because declare job input and pass mounted path as runtime argument. This choice contributes a concrete control that improves reproducibility and makes failure analysis faster during incident response.
+
+Why Others Are Wrong:
+The non-key options are weaker because they introduce avoidable failure risk in either determinism, traceability, or operational governance:
+- Option A: Replace training input with endpoint scoring URI paths. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option B: Copy data into source tree before every job submission. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+- Option D: Keep relative paths and increase timeout/retry settings. This path introduces hidden variability or breaks audit clarity, so it is unreliable under production controls.
+
+Taken together, these alternatives may appear plausible at first glance, but each one fails the combined requirement of stability plus evidence-ready execution history.
+
+Concept Anchor:
+Use this checklist for Consume data in a job | Define parameters for a job: (1) verify the selected response enforces deterministic execution behavior, (2) verify run evidence can be reconstructed from recorded artifacts and metadata, and (3) verify rejected alternatives fail at least one concrete operational control. If any step is unclear, the explanation is not yet strong enough for production-level review.",[]
+Q11,SingleSelect,Select one answer.,D,1,3.1.3|3.1.6,"Correct Answer: D
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Configure an environment for a job run | Run a script as a job.
+
+Why Others Are Wrong:
+- A: 'Install packages interactively on compute instance before each run.' does not best satisfy the constraints in the stem for Configure an environment for a job run | Run a script as a job.
+- B: 'Store `pip freeze` in notebook markdown only.' does not best satisfy the constraints in the stem for Configure an environment for a job run | Run a script as a job.
+- C: 'Use latest package versions each time for freshness.' does not best satisfy the constraints in the stem for Configure an environment for a job run | Run a script as a job.
+
+Concept Anchor: For Configure an environment for a job run | Run a script as a job, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Two team members run the same script and get different results due to package drift. Which practice best improves reproducibility?).",[]
+Q12,SingleSelect,Select one answer.,A,1,3.2.2|3.2.3,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Create a pipeline | Pass data between steps in a pipeline.
+
+Why Others Are Wrong:
+- B: 'Use hard-coded shared storage paths across all components.' does not best satisfy the constraints in the stem for Create a pipeline | Pass data between steps in a pipeline.
+- C: 'Use environment variables to infer previous step paths.' does not best satisfy the constraints in the stem for Create a pipeline | Pass data between steps in a pipeline.
+- D: 'Merge all steps into one script to avoid outputs.' does not best satisfy the constraints in the stem for Create a pipeline | Pass data between steps in a pipeline.
+
+Concept Anchor: For Create a pipeline | Pass data between steps in a pipeline, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: In a pipeline, preprocessing output path is manually retyped in training step arguments, causing intermittent path mismatches. What is the most robust design?).",[]
+Q13,SingleSelect,Select one answer.,B,1,3.3.1,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Define the signature in the MLmodel file.
+
+Why Others Are Wrong:
+- A: 'Add datastore URI to model tags.' does not best satisfy the constraints in the stem for Define the signature in the MLmodel file.
+- C: 'Set endpoint SKU in MLmodel metadata.' does not best satisfy the constraints in the stem for Define the signature in the MLmodel file.
+- D: 'Increase request timeout.' does not best satisfy the constraints in the stem for Define the signature in the MLmodel file.
+
+Concept Anchor: For Define the signature in the MLmodel file, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A logged model fails online inference when callers send unexpected columns. Which logging addition reduces this risk?).",[]
+Q14,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=B,2,3.1.5,Correct Answer: ___1___=A;___2___=B | Why Correct: Declared job inputs must be bound through `${{inputs.*}}` references to preserve reproducible runtime parameter wiring. | Why Others Are Wrong: Output references or unrelated inputs do not bind required command parameters. | Concept Anchor: YAML command-input binding semantics.,[]
+Q15,SingleSelect,Select one answer.,C,1,4.1.1,"Correct Answer: C
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Select and deploy a language model from the model catalog.
+
+Why Others Are Wrong:
+- A: 'Use batch endpoint for interactive chat traffic.' does not best satisfy the constraints in the stem for Select and deploy a language model from the model catalog.
+- B: 'Build custom VM inference service from scratch.' does not best satisfy the constraints in the stem for Select and deploy a language model from the model catalog.
+- D: 'Host model artifacts in Blob and call directly.' does not best satisfy the constraints in the stem for Select and deploy a language model from the model catalog.
+
+Concept Anchor: For Select and deploy a language model from the model catalog, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: A product team wants low-ops, API-based access to a foundation model with managed infrastructure and production-friendly defaults. Which option is best?).",[]
+Q16,SingleSelect,Select one answer.,D,1,4.1.2,"Correct Answer: D
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Compare language models using benchmarks.
+
+Why Others Are Wrong:
+- A: 'Lowest embedding dimension.' does not best satisfy the constraints in the stem for Compare language models using benchmarks.
+- B: 'Highest parameter count only.' does not best satisfy the constraints in the stem for Compare language models using benchmarks.
+- C: 'Most recent model release date only.' does not best satisfy the constraints in the stem for Compare language models using benchmarks.
+
+Concept Anchor: For Compare language models using benchmarks, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You are selecting among several instruction-tuned models for summarization and QA. Which evidence should drive the initial shortlist?).",[]
+Q17,SingleSelect,Select one answer.,A,1,4.2.2|4.2.5,"Correct Answer: A
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Define and track prompt variants | Use tracing to evaluate your flow.
+
+Why Others Are Wrong:
+- B: 'Change prompt, model, and temperature together for maximum gain.' does not best satisfy the constraints in the stem for Define and track prompt variants | Use tracing to evaluate your flow.
+- C: 'Compare only latency metrics and skip output review.' does not best satisfy the constraints in the stem for Define and track prompt variants | Use tracing to evaluate your flow.
+- D: 'Disable tracing to avoid observer effects.' does not best satisfy the constraints in the stem for Define and track prompt variants | Use tracing to evaluate your flow.
+
+Concept Anchor: For Define and track prompt variants | Use tracing to evaluate your flow, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You need to determine whether a rewritten system prompt improves groundedness. Which experiment design is best?).",[]
+Q18,MultiSelect,Select all that apply.,A;B;C,3,4.3.1,"Correct Answer: A;B;C;D
+
+Why Correct: This answer is consistent with MultiSelect requirements ('Select all that apply.') and aligns with the Azure AI/ML concept in Prepare data for RAG, including cleaning, chunking, and embedding.
+
+Why Others Are Wrong: Not applicable for this keyed response.
+
+Concept Anchor: For Prepare data for RAG, including cleaning, chunking, and embedding, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: Which actions are part of robust RAG data preparation?).",[]
+Q19,SingleSelect,Select one answer.,B,1,4.3.3,"Correct Answer: B
+
+Why Correct: This answer is consistent with SingleSelect requirements ('Select one answer.') and aligns with the Azure AI/ML concept in Configure an Azure AI Search-based index store.
+
+Why Others Are Wrong:
+- A: 'Keep only vector field and filter by prompt instructions.' does not best satisfy the constraints in the stem for Configure an Azure AI Search-based index store.
+- C: 'Store metadata inside plain text body only.' does not best satisfy the constraints in the stem for Configure an Azure AI Search-based index store.
+- D: 'Avoid schema fields and depend on default parser behavior.' does not best satisfy the constraints in the stem for Configure an Azure AI Search-based index store.
+
+Concept Anchor: For Configure an Azure AI Search-based index store, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: You need hybrid retrieval with semantic ranking and metadata filters by `region`. Which index configuration best supports this?).",[]
+Q20,HotspotCodeCompletion,Select the correct option for each placeholder.,___1___=A;___2___=B,2,4.4.3,"Correct Answer: ___1___=A;___2___=B
+
+Why Correct: This answer is consistent with HotspotCodeCompletion requirements ('Select the correct option for each placeholder.') and aligns with the Azure AI/ML concept in Run a fine-tuning job.
+
+Why Others Are Wrong: Alternative mappings/orders/placeholders conflict with the keyed structure for this hotspotcodecompletion item.
+
+Concept Anchor: For Run a fine-tuning job, choose the option pattern that satisfies the operational constraints in the prompt (prompt focus: ```python job = { ""epochs"": ___1___, ""learning_rate"": ___2___, ""train_data"": ""azureml:chat_train:2"", ""validation_data"": ""azureml:chat_val:2"" } # Observed: # - train loss decreases ).",[]

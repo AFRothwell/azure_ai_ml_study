@@ -1,0 +1,95 @@
+version: 1
+name: audit_closure_pipeline_policy
+
+contract:
+  contract_version: "2026-03-17.v1"
+  scope: "backend_acceptance"
+  threshold_set: "default"
+
+orchestration:
+  run_mode: orchestrated
+  orchestrator_enforced: true
+  required_stage_order:
+    - workspace_prepared
+    - shell_validated
+    - shell_promoted
+    - final_validated
+    - gates_completed
+    - curation_completed
+    - exemplar_completed
+    - export_completed
+    - snapshot_completed
+    - issue_register_completed
+
+duplicates:
+  window:
+    same_section: true
+    same_question_type: true
+    same_subsection_optional: false
+  normalization:
+    lowercase: true
+    strip_punctuation: true
+    collapse_whitespace: true
+  metrics:
+    sequence_ratio_threshold: 0.90
+    token_jaccard_threshold: 0.72
+
+replay_invariants:
+  include_fields:
+    - bank_question_id
+    - stem_text
+    - selection_instruction
+    - question_type
+    - correct_answers
+    - subsection_refs
+    - primary_subsection_ref
+    - main_options_json
+    - matching_items_json
+    - matching_targets_json
+    - hotspot_placeholders_json
+    - rationale_correct_answer
+    - rationale_why_correct
+    - rationale_why_others_wrong
+    - rationale_concept_anchor
+  exclude_fields:
+    - quality_rank
+    - quality_score
+    - composite_score
+    - difficulty_score
+    - difficulty_level
+    - difficulty_min_required_score
+    - difficulty_pass
+    - difficulty_fail_reasons
+    - difficulty_anti_patterns
+    - difficulty_warnings
+    - content_passed
+    - content_hard_fail_codes
+    - content_warning_codes
+    - content_warning_heavy
+    - content_eligible
+    - rewrite_priority
+    - rank_strategy
+    - created_utc
+    - generated_utc
+    - run_id
+    - snapshot_id
+    - imported_utc
+    - archived_utc
+
+clean_cycle:
+  accepted_min_count: 10
+  accepted_min_type_coverage: 3
+  accepted_min_section_coverage: 3
+  warning_heavy_cap_percent: 1.0
+  warning_heavy_count_threshold: 2
+  critical_warning_codes:
+    - THIN_WHY_CORRECT
+    - THIN_WHY_OTHERS_WRONG
+    - THIN_CONCEPT_ANCHOR
+    - GENERIC_EXPLANATION_PHRASES
+    - MISSING_EXAMPLE
+    - MISSING_FAILURE_MODE
+    - MISSING_LONGHAND_SECTION
+    - MISSING_SHORTHAND_SECTION
+    - THROWAWAY_DISTRACTOR
+  clean_streak_target: 3
