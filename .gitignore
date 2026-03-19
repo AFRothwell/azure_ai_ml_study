@@ -1,0 +1,16 @@
+# Sensitive browser profile captures from fetcher tooling
+tools/azure_ai_ml_question_fetcher/chrome_profile_dp100/
+tools/azure_ai_ml_question_fetcher/webpage_examples/chrome_profile_dp100/
+
+# Environment files
+.env
+*.env
+
+# Local Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local archive workspace content
+archive/
